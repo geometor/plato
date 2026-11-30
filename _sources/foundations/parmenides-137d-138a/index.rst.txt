@@ -3,7 +3,8 @@
 :type: book
 :title: Round Equidistance & Optical Straightness
 :canonical_id: Parmenides 137d–138a
-:folio: Parm. 137d
+:folio: Parm. 138a
+:folios: Parm. 138a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _parmenides-137d-138a:
@@ -15,17 +16,12 @@ Round Equidistance & Optical Straightness
 
 .. rubric:: First Hypothesis: Round Equidistance & Optical Straightness (Parm. 137d–138a)
 
-
 VI.1 Round Equidistance & Optical Straightness: First Hypothesis (Parm. 137d–138a)
 ----------------------------------------------------------------------------------
-
-*English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1687 (Jowett 3rd ed., 1892)*
 
 .. _stephanus-parmenides-137d:
 .. _stephanus-parmenides-137e:
 .. _stephanus-parmenides-138a:
-
-.. folio:: Parm. 138a
 
 But if it has no parts, it will have neither beginning, middle, nor end; for these would of course be parts of it.
 

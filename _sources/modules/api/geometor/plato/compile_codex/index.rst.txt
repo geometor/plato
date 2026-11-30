@@ -9,11 +9,11 @@ geometor.plato.compile_codex
 
    Parses John Burnet's Oxford Classical Text TEI-XML (`tlg0059.*.burnet_oct.xml`) and
    Benjamin Jowett's 3rd-edition English texts (`*_jowett_pg*.txt`), aligns Stephanus
-   marginal pagination (`.. folio::`) and cross-reference anchors (`.. _stephanus-...:`)
-   across both primary language tracks, wires standalone interactive `.euclid-graphic`
-   SVG figures (`.. picture:: /_static/figures/...`), and compiles all companion tracks
-   (`-en.rst`, `-el.rst`, `-summary.rst`, `-notes.rst`), apparatus pages, and the Book
-   index (`docsrc/loci_mathematici/index.rst`).
+   pagination into frontmatter (`:folio:` / `:folios:`) and cross-reference anchors
+   (`.. _stephanus-...:`) across both primary language tracks, wires standalone interactive
+   `.euclid-graphic` SVG figures (`.. picture:: /_static/figures/...`), and compiles all
+   companion tracks (`-en.rst`, `-el.rst`, `-summary.rst`, `-notes.rst`), apparatus pages,
+   and the Book index (`docsrc/loci_mathematici/index.rst`).
 
 
 

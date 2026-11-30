@@ -4,6 +4,7 @@
 :title: Pure Geometric Beauty by Compass & Rule
 :canonical_id: Philebus 51b–52c
 :folio: Phil. 51b
+:folios: Phil. 51b, Phil. 51d, Phil. 51e, Phil. 52a, Phil. 52b, Phil. 52c
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _philebus-51b-52c:
@@ -15,15 +16,10 @@ Pure Geometric Beauty by Compass & Rule
 
 .. rubric:: True Aesthetic Purity: Surfaces and Solids of Compass, Rule & Square (Phil. 51b–52c)
 
-
 VI.4 Pure Geometric Beauty Constructed by Compass, Rule & Square (Phil. 51b–52c)
 --------------------------------------------------------------------------------
 
-*English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1744 (Jowett 3rd ed., 1892)*
-
 .. _stephanus-philebus-51b:
-
-.. folio:: Phil. 51b
 
 **SOCRATES:** True pleasures are those which are given by beauty of colour and form, and most of those which arise from smells; those of sound, again, and in general those of which the want is painless and unconscious, and of which the fruition is palpable to sense and pleasant and unalloyed with pain.
 
@@ -31,8 +27,6 @@ VI.4 Pure Geometric Beauty Constructed by Compass, Rule & Square (Phil. 51b–52
 
 .. _stephanus-philebus-51c:
 .. _stephanus-philebus-51d:
-
-.. folio:: Phil. 51d
 
 **SOCRATES:** My meaning is certainly not obvious, and I will endeavour to be plainer. I do not mean by beauty of form such beauty as that of animals or pictures, which the many would suppose to be my meaning; but, says the argument, understand me to mean straight lines and circles, and the plane or solid figures which are formed out of them by turning-lathes and rulers and measurers of angles; for these I affirm to be not only relatively beautiful, like other things, but they are eternally and absolutely beautiful, and they have peculiar pleasures, quite unlike the pleasures of scratching. And there are colours which are of the same character, and have similar pleasures; now do you understand my meaning?
 
@@ -48,23 +42,17 @@ VI.4 Pure Geometric Beauty Constructed by Compass, Rule & Square (Phil. 51b–52
 
 .. _stephanus-philebus-51e:
 
-.. folio:: Phil. 51e
-
 **SOCRATES:** To these may be added the pleasures of knowledge, if no hunger of knowledge and no pain caused by such hunger precede them.
 
 **PROTARCHUS:** And this is the case.
 
 .. _stephanus-philebus-52a:
 
-.. folio:: Phil. 52a
-
 **SOCRATES:** Well, but if a man who is full of knowledge loses his knowledge, are there not pains of forgetting?
 
 **PROTARCHUS:** Not necessarily, but there may be times of reflection, when he feels grief at the loss of his knowledge.
 
 .. _stephanus-philebus-52b:
-
-.. folio:: Phil. 52b
 
 **SOCRATES:** Yes, my friend, but at present we are enumerating only the natural perceptions, and have nothing to do with reflection.
 
@@ -73,8 +61,6 @@ VI.4 Pure Geometric Beauty Constructed by Compass, Rule & Square (Phil. 51b–52
 **SOCRATES:** These pleasures of knowledge, then, are unmixed with pain; and they are not the pleasures of the many but of a very few.
 
 .. _stephanus-philebus-52c:
-
-.. folio:: Phil. 52c
 
 **PROTARCHUS:** Quite true.
 

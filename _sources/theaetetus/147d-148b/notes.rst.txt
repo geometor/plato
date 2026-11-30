@@ -38,16 +38,22 @@ In ``geometor.plato.constructions.construct_theodorus_spiral`` and ``classify_th
 II. Literal Greek Mathematical Philology (*Contra Paraphrasim*)
 ---------------------------------------------------------------
 
-- **147d3–5 — περὶ δυνάμεών τι ἡμῖν Θεόδωρος ὅδε ἔγραφε, τῆς τε τρίποδος πέρι καὶ πεντέποδος**: :person:`Jowett <jowett>` translates *'Theodorus was writing out for us something about roots, showing that the sides of squares containing three or five square feet...'*. Crucially, **ἔγραφε** means *was drawing geometric diagrams*, and **δύναμις** (:term:`dynamis <dynamis>`) does *not* mean an algebraic number 'root', but a **line segment named from the square area it has the power (*δύναται*) to form**. Likewise **τρίπους** and **πεντέπους** denote *squares of three and five square feet* (literally 'the three-foot [power]', where linear vs. areal 'foot' is determined by feminine *δύναμις*).
+- **147d3–5 — περὶ δυνάμεών τι ἡμῖν Θεόδωρος ὅδε ἔγραφε, τῆς τε τρίποδος πέρι καὶ πεντέποδος**: :person:`Jowett <jowett>` translates *'Theodorus was writing out for us something about roots, showing that the sides of squares containing three or five square feet...'. Crucially, **ἔγραφε** means *was drawing geometric diagrams*, and **δύναμις** (:term:`dynamis <dynamis>`) does *not* mean an algebraic number 'root', but a **line segment named from the square area it has the power (*δύναται*) to form*. Likewise **τρίπους** and **πεντέπους** denote *squares of three and five square feet* (literally 'the three-foot [power]', where linear vs. areal 'foot' is determined by feminine *δύναμις*).
 - **147e5–148a4 — τὸν ἴσον ἰσάκις… προμήκη δὲ ἀριθμόν**: Burnet's exact multiplicative syntax *ἴσος ἰσάκις γιγνόμενος* ('becoming equal-times-equal', :math:`k \times k`) vs. *πλείων ἐλαττονάκις ἢ ἐλάττων πλειονάκις* ('greater times less or less times greater') is preserved verbatim in :cite:`Euclid Elements VII, Defs. 16–19 <euclid:VII.def.16>`. Note that Plato uses :term:`promēkēs <promekes>` (*oblong*) broadly for *any* non-square integer, whereas later Neopythagoreans restricted *heteromēkēs* to :math:`k(k+1)`.
 - **148b1–2 — ὡς μήκει μὲν οὐ συμμέτρους ἐκείναις, τοῖς δ’ ἐπιπέδοις ἃ δύνανται**: Literally *'incommensurable with those in length, but [commensurable] by the plane figures which they have the power to form'*—the verbatim ancestor of :cite:`Euclid Elements X, Defs. 1–2 <euclid:X.def.1>` (*εὐθεῖαι δυνάμει σύμμετροί εἰσιν, ὅταν τὰ ἀπ’ αὐτῶν τετράγωνα τῷ αὐτῷ χωρίῳ μετρῆται*, 'straight lines are commensurable in square/power when the squares on them are measured by the same area').
 
 III. Reception in Euclid Books VII, X & Sister Repositories
 -----------------------------------------------------------
 
-All five sister-corpus citations (`plato:theaetetus`, `147.d`, `147D`, `147.d.sqq`, `147-e-148-b` in ``geometor/euclid`` and ``geometor/elements``) converge on **Elements X.9** (attributed explicitly to :person:`Theaetetus <theaetetus>` by an ancient scholium going back to Pappus): *Squares on straight lines commensurable in length have to one another the ratio which a square number has to a square number; and squares which do not have the ratio of square to square have sides incommensurable in length*.
+All five sister-corpus citations (`plato:theaetetus`, `147.d`, `147D`, `147.d.sqq`, `147-e-148-b` in ``geometor/euclid`` and ``geometor/elements``) converge on **Elements X.9** (attributed explicitly to :person:`Theaetetus <theaetetus>` by an ancient scholium going back to Pappus): *Squares on straight lines commensurable in length have to one another the ratio which a square number has to a square number; and squares which do not have the ratio of square to square have sides incommensurable in length.*
 
 IV. Executable Symbolic Verification
 ------------------------------------
 
 In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions and Rational Trigonometry verification routines for **Unit II** live in ``src/geometor/plato/`` and the companion walkthrough :doc:`/demos/index`.
+
+Textual Provenance
+------------------
+
+- **English Track**: English translation by :person:`Benjamin Jowett <jowett>` (3rd ed., 1892) · Project Gutenberg #1726.
+- **Greek Track**: :person:`John Burnet <burnet>`, *Platonis Opera*, Tomus I (Oxford, 1900; 2nd ed. 1905) · ``tlg0059.tlg006``.

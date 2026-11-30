@@ -1,4 +1,3 @@
-\
 :layout: book
 :type: summary
 :title: The Nuptial Number — Summary

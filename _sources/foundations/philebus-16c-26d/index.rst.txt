@@ -4,6 +4,7 @@
 :title: Limit (Peras), Unlimited (Apeiron) & Measure
 :canonical_id: Philebus 16c–26d
 :folio: Phil. 16c
+:folios: Phil. 16c, Phil. 16e, Phil. 17a, Phil. 17b, Phil. 17c, Phil. 17e, Phil. 18a, Phil. 18b, Phil. 18d, Phil. 18e, Phil. 19a, Phil. 19b, Phil. 19e, Phil. 20a, Phil. 20b, Phil. 20c, Phil. 20d, Phil. 20e, Phil. 21a, Phil. 21b, Phil. 21d, Phil. 21e, Phil. 22a, Phil. 22b, Phil. 22c, Phil. 22e, Phil. 23a, Phil. 23b, Phil. 23c, Phil. 23d, Phil. 23e, Phil. 24a, Phil. 24b, Phil. 24d, Phil. 24e, Phil. 25a, Phil. 25b, Phil. 25c, Phil. 25d, Phil. 25e, Phil. 26a, Phil. 26b, Phil. 26c, Phil. 26d
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _philebus-16c-26d:
@@ -15,15 +16,10 @@ Limit (Peras), Unlimited (Apeiron) & Measure
 
 .. rubric:: The Divine Method of Limit, Unlimited & Mathematical Measure (Phil. 16c–26d)
 
-
 VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–26d)
 ----------------------------------------------------------------------------------
 
-*English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1744 (Jowett 3rd ed., 1892)*
-
 .. _stephanus-philebus-16c:
-
-.. folio:: Phil. 16c
 
 **SOCRATES:** The reverse of unimportant, my boys, as Philebus calls you, and there neither is nor ever will be a better than my own favourite way, which has nevertheless already often deserted me and left me helpless in the hour of need.
 
@@ -31,8 +27,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-16d:
 .. _stephanus-philebus-16e:
-
-.. folio:: Phil. 16e
 
 **SOCRATES:** One which may be easily pointed out, but is by no means easy of application; it is the parent of all the discoveries in the arts.
 
@@ -52,8 +46,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-17a:
 
-.. folio:: Phil. 17a
-
 **SOCRATES:** And yet not by knowing either that sound is one or that sound is infinite are we perfect in the art of speech, but the knowledge of the number and nature of sounds is what makes a man a grammarian.
 
 **PROTARCHUS:** Very true.
@@ -63,8 +55,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 **PROTARCHUS:** How so?
 
 .. _stephanus-philebus-17b:
-
-.. folio:: Phil. 17b
 
 **SOCRATES:** Sound is one in music as well as in grammar?
 
@@ -78,16 +68,12 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-17c:
 
-.. folio:: Phil. 17c
-
 **PROTARCHUS:** Nothing.
 
 **SOCRATES:** But when you have learned what sounds are high and what low, and the number and nature of the intervals and their limits or proportions, and the systems compounded out of them, which our fathers discovered, and have handed down to us who are their descendants under the name of harmonies; and the affections corresponding to them in the movements of the human body, which when measured by numbers ought, as they say, to be called rhythms and measures; and they tell us that the same principle should be applied to every one and many;--when, I say, you have learned all this, then, my dear friend, you are perfect; and you may be said to understand any other subject, when you have a similar grasp of it. But the infinity of kinds and the infinity of individuals which there is in each of them, when not classified, creates in every one of us a state of infinite ignorance; and he who never looks for number in anything, will not himself be looked for in the number of famous men.
 
 .. _stephanus-philebus-17d:
 .. _stephanus-philebus-17e:
-
-.. folio:: Phil. 17e
 
 **PROTARCHUS:** I think that what Socrates is now saying is excellent, Philebus.
 
@@ -107,15 +93,11 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-18a:
 
-.. folio:: Phil. 18a
-
 **SOCRATES:** Are you going to ask, Philebus, what this has to do with the argument?
 
 **PHILEBUS:** Yes, that is a question which Protarchus and I have been long asking.
 
 .. _stephanus-philebus-18b:
-
-.. folio:: Phil. 18b
 
 **SOCRATES:** Assuredly you have already arrived at the answer to the question which, as you say, you have been so long asking?
 
@@ -127,8 +109,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-18c:
 .. _stephanus-philebus-18d:
-
-.. folio:: Phil. 18d
 
 **SOCRATES:** And we maintain that they are each of them one?
 
@@ -150,8 +130,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-18e:
 
-.. folio:: Phil. 18e
-
 **PHILEBUS:** What is that?
 
 **SOCRATES:** I remember to have heard long ago certain discussions about pleasure and wisdom, whether awake or in a dream I cannot tell; they were to the effect that neither the one nor the other of them was the good, but some third thing, which was different from them, and better than either. If this be clearly established, then pleasure will lose the victory, for the good will cease to be identified with her:--Am I not right?
@@ -160,15 +138,11 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-19a:
 
-.. folio:: Phil. 19a
-
 **SOCRATES:** And there will cease to be any need of distinguishing the kinds of pleasures, as I am inclined to think, but this will appear more clearly as we proceed.
 
 **PROTARCHUS:** Capital, Socrates; pray go on as you propose.
 
 .. _stephanus-philebus-19b:
-
-.. folio:: Phil. 19b
 
 **SOCRATES:** But, let us first agree on some little points.
 
@@ -185,8 +159,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 .. _stephanus-philebus-19c:
 .. _stephanus-philebus-19d:
 .. _stephanus-philebus-19e:
-
-.. folio:: Phil. 19e
 
 **SOCRATES:** And no one can deny that all percipient beings desire and hunt after good, and are eager to catch and have the good about them, and care not for the attainment of anything which is not accompanied by good.
 
@@ -212,8 +184,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-20a:
 
-.. folio:: Phil. 20a
-
 **PROTARCHUS:** Certainly I should.
 
 **SOCRATES:** Would you consider that there was still anything wanting to you if you had perfect pleasure?
@@ -224,15 +194,11 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-20b:
 
-.. folio:: Phil. 20b
-
 **PROTARCHUS:** Why should I? Having pleasure I should have all things.
 
 **SOCRATES:** Living thus, you would always throughout your life enjoy the greatest pleasures?
 
 .. _stephanus-philebus-20c:
-
-.. folio:: Phil. 20c
 
 **PROTARCHUS:** I should.
 
@@ -246,8 +212,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-20d:
 
-.. folio:: Phil. 20d
-
 **SOCRATES:** But is such a life eligible?
 
 **PROTARCHUS:** I cannot answer you, Socrates; the argument has taken away from me the power of speech.
@@ -258,13 +222,9 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-20e:
 
-.. folio:: Phil. 20e
-
 **SOCRATES:** I want to know whether any one of us would consent to live, having wisdom and mind and knowledge and memory of all things, but having no sense of pleasure or pain, and wholly unaffected by these and the like feelings?
 
 .. _stephanus-philebus-21a:
-
-.. folio:: Phil. 21a
 
 **PROTARCHUS:** Neither life, Socrates, appears eligible to me, nor is likely, as I should imagine, to be chosen by any one else.
 
@@ -278,8 +238,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-21b:
 
-.. folio:: Phil. 21b
-
 **SOCRATES:** But do you see the consequence?
 
 **PROTARCHUS:** To be sure I do. The consequence is, that two out of the three lives which have been proposed are neither sufficient nor eligible for man or for animal.
@@ -290,8 +248,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-21c:
 .. _stephanus-philebus-21d:
-
-.. folio:: Phil. 21d
 
 **SOCRATES:** And now have I not sufficiently shown that Philebus' goddess is not to be regarded as identical with the good?
 
@@ -309,8 +265,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-21e:
 
-.. folio:: Phil. 21e
-
 **PROTARCHUS:** Yes, and more than that, because you do not seem to be aware that none of us will let you go home until you have finished the argument.
 
 **SOCRATES:** Heavens! Protarchus, that will be a tedious business, and just at present not at all an easy one. For in going to war in the cause of mind, who is aspiring to the second prize, I ought to have weapons of another make from those which I used before; some, however, of the old ones may do again. And must I then finish the argument?
@@ -319,8 +273,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-22a:
 
-.. folio:: Phil. 22a
-
 **SOCRATES:** Let us be very careful in laying the foundation.
 
 **PROTARCHUS:** What do you mean?
@@ -328,8 +280,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 **SOCRATES:** Let us divide all existing things into two, or rather, if you do not object, into three classes.
 
 .. _stephanus-philebus-22b:
-
-.. folio:: Phil. 22b
 
 **PROTARCHUS:** Upon what principle would you make the division?
 
@@ -341,16 +291,12 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-22c:
 
-.. folio:: Phil. 22c
-
 **PROTARCHUS:** Certainly.
 
 **SOCRATES:** Let us assume these two principles, and also a third, which is compounded out of them; but I fear that I am ridiculously clumsy at these processes of division and enumeration.
 
 .. _stephanus-philebus-22d:
 .. _stephanus-philebus-22e:
-
-.. folio:: Phil. 22e
 
 **PROTARCHUS:** What do you mean, my good friend?
 
@@ -370,8 +316,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-23a:
 
-.. folio:: Phil. 23a
-
 **PROTARCHUS:** If you would explain to me a little more about them, perhaps I might be able to follow you.
 
 **SOCRATES:** Well, the two classes are the same which I mentioned before, one the finite, and the other the infinite; I will first show that the infinite is in a certain sense many, and the finite may be hereafter discussed.
@@ -384,8 +328,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-23b:
 
-.. folio:: Phil. 23b
-
 **SOCRATES:** Ever, as we say, into the hotter and the colder there enters a more and a less.
 
 **PROTARCHUS:** Yes.
@@ -396,8 +338,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-23c:
 
-.. folio:: Phil. 23c
-
 **SOCRATES:** Yes, my dear Protarchus, and your answer reminds me that such an expression as 'exceedingly,' which you have just uttered, and also the term 'gently,' have the same significance as more or less; for whenever they occur they do not allow of the existence of quantity--they are always introducing degrees into actions, instituting a comparison of a more or a less excessive or a more or a less gentle, and at each creation of more or less, quantity disappears. For, as I was just now saying, if quantity and measure did not disappear, but were allowed to intrude in the sphere of more and less and the other comparatives, these last would be driven out of their own domain. When definite quantity is once admitted, there can be no longer a 'hotter' or a 'colder' (for these are always progressing, and are never in one stay); but definite quantity is at rest, and has ceased to progress. Which proves that comparatives, such as the hotter and the colder, are to be ranked in the class of the infinite.
 
 **PROTARCHUS:** Your remark certainly has the look of truth, Socrates; but these subjects, as you were saying, are difficult to follow at first. I think however, that if I could hear the argument repeated by you once or twice, there would be a substantial agreement between us.
@@ -405,8 +345,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 **SOCRATES:** Yes, and I will try to meet your wish; but, as I would rather not waste time in the enumeration of endless particulars, let me know whether I may not assume as a note of the infinite--
 
 .. _stephanus-philebus-23d:
-
-.. folio:: Phil. 23d
 
 **PROTARCHUS:** What?
 
@@ -418,8 +356,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-23e:
 
-.. folio:: Phil. 23e
-
 **PROTARCHUS:** Excellent, Socrates.
 
 **SOCRATES:** And now what nature shall we ascribe to the third or compound kind?
@@ -430,13 +366,9 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-24a:
 
-.. folio:: Phil. 24a
-
 **PROTARCHUS:** Offer up a prayer, then, and think.
 
 .. _stephanus-philebus-24b:
-
-.. folio:: Phil. 24b
 
 **SOCRATES:** I am thinking, Protarchus, and I believe that some God has befriended us.
 
@@ -452,8 +384,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-24c:
 .. _stephanus-philebus-24d:
-
-.. folio:: Phil. 24d
 
 **SOCRATES:** Add to them drier, wetter, more, less, swifter, slower, greater, smaller, and all that in the preceding argument we placed under the unity of more and less.
 
@@ -471,8 +401,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-24e:
 
-.. folio:: Phil. 24e
-
 **PROTARCHUS:** I understand; you seem to me to mean that the various opposites, when you mingle with them the class of the finite, takes certain forms.
 
 **SOCRATES:** Yes, that is my meaning.
@@ -483,8 +411,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-25a:
 
-.. folio:: Phil. 25a
-
 **PROTARCHUS:** Certainly.
 
 **SOCRATES:** And whereas the high and low, the swift and the slow are infinite or unlimited, does not the addition of the principles aforesaid introduce a limit, and perfect the whole frame of music?
@@ -492,8 +418,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 **PROTARCHUS:** Yes, certainly.
 
 .. _stephanus-philebus-25b:
-
-.. folio:: Phil. 25b
 
 **SOCRATES:** Or, again, when cold and heat prevail, does not the introduction of them take away excess and indefiniteness, and infuse moderation and harmony?
 
@@ -507,8 +431,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-25c:
 
-.. folio:: Phil. 25c
-
 **PROTARCHUS:** Her ways are much to my mind, Socrates.
 
 **SOCRATES:** You will observe that I have spoken of three classes?
@@ -518,8 +440,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 **SOCRATES:** That is because the amazing variety of the third class is too much for you, my dear friend; but there was not this difficulty with the infinite, which also comprehended many classes, for all of them were sealed with the note of more and less, and therefore appeared one.
 
 .. _stephanus-philebus-25d:
-
-.. folio:: Phil. 25d
 
 **PROTARCHUS:** True.
 
@@ -531,8 +451,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-25e:
 
-.. folio:: Phil. 25e
-
 **PROTARCHUS:** I understand.
 
 **SOCRATES:** Still there was, as we said, a fourth class to be investigated, and you must assist in the investigation; for does not everything which comes into being, of necessity come into being through a cause?
@@ -540,8 +458,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 **PROTARCHUS:** Yes, certainly; for how can there be anything which has no cause?
 
 .. _stephanus-philebus-26a:
-
-.. folio:: Phil. 26a
 
 **SOCRATES:** And is not the agent the same as the cause in all except name; the agent and the cause may be rightly called one?
 
@@ -551,15 +467,11 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 
 .. _stephanus-philebus-26b:
 
-.. folio:: Phil. 26b
-
 **PROTARCHUS:** We shall.
 
 **SOCRATES:** The agent or cause always naturally leads, and the patient or effect naturally follows it?
 
 .. _stephanus-philebus-26c:
-
-.. folio:: Phil. 26c
 
 **PROTARCHUS:** Certainly.
 
@@ -574,8 +486,6 @@ VI.3 Limit (Peras), the Unlimited (Apeiron) & Mathematical Measure (Phil. 16c–
 **SOCRATES:** And the creator or cause of them has been satisfactorily proven to be distinct from them,--and may therefore be called a fourth principle?
 
 .. _stephanus-philebus-26d:
-
-.. folio:: Phil. 26d
 
 **PROTARCHUS:** So let us call it.
 
