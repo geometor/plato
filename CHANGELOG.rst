@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.1.6 (2026-11-30)
+------------------
+
+- Enforced Wave 2 track purity across all 14 primary passages: stripped repeated Benjamin Jowett translation headers, Burnet bibliographic banners, and inline Greek ``.. epigraph::`` boxes from primary reading tracks, relocating full edition provenance into sibling ``notes.rst`` files and updating ``geometor.plato.compile_codex`` to emit clean primary tracks.
+- Migrated all 266 inline ``.. folio::`` directives across ``docsrc/`` into frontmatter ``:folios:`` via ``photon_platform.publish.folio_assemble.migrate_inline_folios_to_frontmatter`` for seamless prose and footer-bar Stephanus provenance navigation; removed stray leading backslashes on ``republic/546b-d/``.
+- Authored concise scholarly ``summary.rst`` synopses for all five Book Codex roots (``meno``, ``theaetetus``, ``republic``, ``timaeus``, ``foundations``) and wired ``Summary`` into book-root track switchers, achieving ``issues=0 | advisories=0`` under ``publish audit-book --strict``.
+
 0.1.5 (2026-11-15)
 ------------------
 

@@ -2,11 +2,11 @@
 
 Parses John Burnet's Oxford Classical Text TEI-XML (`tlg0059.*.burnet_oct.xml`) and
 Benjamin Jowett's 3rd-edition English texts (`*_jowett_pg*.txt`), aligns Stephanus
-marginal pagination (`.. folio::`) and cross-reference anchors (`.. _stephanus-...:`)
-across both primary language tracks, wires standalone interactive `.euclid-graphic`
-SVG figures (`.. picture:: /_static/figures/...`), and compiles all companion tracks
-(`-en.rst`, `-el.rst`, `-summary.rst`, `-notes.rst`), apparatus pages, and the Book
-index (`docsrc/loci_mathematici/index.rst`).
+pagination into frontmatter (`:folio:` / `:folios:`) and cross-reference anchors
+(`.. _stephanus-...:`) across both primary language tracks, wires standalone interactive
+`.euclid-graphic` SVG figures (`.. picture:: /_static/figures/...`), and compiles all
+companion tracks (`-en.rst`, `-el.rst`, `-summary.rst`, `-notes.rst`), apparatus pages,
+and the Book index (`docsrc/loci_mathematici/index.rst`).
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from geometor.plato.apparatus import write_apparatus_artifacts
-from geometor.plato.commentary import UNIT_EPIGRAPHS, UNIT_NOTES, UNIT_SUMMARIES
+from geometor.plato.commentary import UNIT_NOTES, UNIT_SUMMARIES
 from geometor.plato.concordance import write_concordance_artifacts
 from geometor.plato.render import export_all_codex_figures
 from geometor.plato.units import (
@@ -336,38 +336,47 @@ def _render_unit_en_rst(
     sources_dir: Path,
     en_passages_cache: dict[str, list[tuple[list[str], str]]],
 ) -> str:
-    """Render ``<slug>/<slug>-en.rst``."""
-    ep_el, ep_en, ep_loc = UNIT_EPIGRAPHS[unit.slug]
+    """Render ``<slug>/<slug>-en.rst`` with pure English text and frontmatter ``:folios:``."""
+    ordered_folios: list[str] = []
+    seen_folios: set[str] = set()
+    for passage in unit.passages:
+        abbr = DIALOGUE_FOLIO_ABBR[passage.dialogue_key]
+        for mlist, _ in en_passages_cache[passage.passage_id]:
+            if mlist:
+                fid = f"{abbr} {mlist[-1]}"
+                if fid not in seen_folios:
+                    seen_folios.add(fid)
+                    ordered_folios.append(fid)
+
+    lead_folio = ordered_folios[0] if ordered_folios else unit.stephanus_summary
     lines = [
         f":order: {order_num}",
         ":layout: book",
         f":title: {unit.unit_number} — {unit.title}",
         f":canonical_id: {unit.stephanus_summary}",
         f":original_id: Stephanus {unit.stephanus_summary}",
-        f":folio: {unit.stephanus_summary}",
-        "",
-        f".. _{unit.slug}:",
-        f".. _{unit.slug}-en:",
-        "",
-        "=" * len(f"{unit.unit_number} — {unit.title}"),
-        f"{unit.unit_number} — {unit.title}",
-        "=" * len(f"{unit.unit_number} — {unit.title}"),
-        "",
-        f".. rubric:: {unit.subtitle}",
-        "",
-        ".. epigraph::",
-        "",
-        f"   *{ep_el}*",
-        "",
-        f"   {ep_en} — **{ep_loc}**",
-        "",
-        *_render_picture_block(unit),
+        f":folio: {lead_folio}",
     ]
+    if ordered_folios:
+        lines.append(f":folios: {', '.join(ordered_folios)}")
+    lines.extend(
+        [
+            "",
+            f".. _{unit.slug}:",
+            f".. _{unit.slug}-en:",
+            "",
+            "=" * len(f"{unit.unit_number} — {unit.title}"),
+            f"{unit.unit_number} — {unit.title}",
+            "=" * len(f"{unit.unit_number} — {unit.title}"),
+            "",
+            f".. rubric:: {unit.subtitle}",
+            "",
+            *_render_picture_block(unit),
+        ]
+    )
 
     emitted_global_anchors: set[str] = set()
     for passage in unit.passages:
-        meta = DIALOGUE_METADATA[passage.dialogue_key]
-        abbr = DIALOGUE_FOLIO_ABBR[passage.dialogue_key]
         lines.extend(
             [
                 f".. _{passage.passage_id}-en:",
@@ -375,20 +384,18 @@ def _render_unit_en_rst(
                 passage.heading,
                 "-" * len(passage.heading),
                 "",
-                f"*English Translation by Benjamin Jowett (3rd ed., 1892) · {meta['jowett_pg']}*",
-                "",
             ]
         )
 
         for mlist, para_text in en_passages_cache[passage.passage_id]:
+            emitted_any = False
             for sec in mlist:
                 anchor = f"stephanus-{passage.dialogue_key}-{sec}"
                 if anchor not in emitted_global_anchors:
                     lines.append(f".. _{anchor}:")
                     emitted_global_anchors.add(anchor)
-            if mlist:
-                lines.append("")
-                lines.append(f".. folio:: {abbr} {mlist[-1]}")
+                    emitted_any = True
+            if emitted_any:
                 lines.append("")
             lines.append(para_text)
             lines.append("")
@@ -400,7 +407,19 @@ def _render_unit_el_rst(
     unit: CodexUnitSpec,
     el_passages_cache: dict[str, list[GreekParagraph]],
 ) -> str:
-    """Render ``<slug>/<slug>-el.rst``."""
+    """Render ``<slug>/<slug>-el.rst`` with pure Burnet OCT Greek and frontmatter ``:folios:``."""
+    ordered_folios: list[str] = []
+    seen_folios: set[str] = set()
+    for passage in unit.passages:
+        abbr = DIALOGUE_FOLIO_ABBR[passage.dialogue_key]
+        for gp in el_passages_cache[passage.passage_id]:
+            if gp.milestones:
+                fid = f"{abbr} {gp.milestones[-1]}"
+                if fid not in seen_folios:
+                    seen_folios.add(fid)
+                    ordered_folios.append(fid)
+
+    lead_folio = ordered_folios[0] if ordered_folios else unit.stephanus_summary
     heading_main = f"{unit.unit_number} — {unit.title} — Greek (Burnet OCT)"
     lines = [
         ":layout: book",
@@ -408,23 +427,27 @@ def _render_unit_el_rst(
         f":title: {heading_main}",
         f":canonical_id: {unit.stephanus_summary}",
         f":original_id: Stephanus {unit.stephanus_summary}",
-        f":folio: {unit.stephanus_summary}",
-        "",
-        f".. _{unit.slug}-el:",
-        "",
-        "=" * len(heading_main),
-        heading_main,
-        "=" * len(heading_main),
-        "",
-        f".. rubric:: Greek Edition (Burnet OCT) (Ioannes Burnet, 1900–1907) · {unit.stephanus_summary}",
-        "",
-        *_render_picture_block(unit),
+        f":folio: {lead_folio}",
     ]
+    if ordered_folios:
+        lines.append(f":folios: {', '.join(ordered_folios)}")
+    lines.extend(
+        [
+            "",
+            f".. _{unit.slug}-el:",
+            "",
+            "=" * len(heading_main),
+            heading_main,
+            "=" * len(heading_main),
+            "",
+            f".. rubric:: Greek Edition (Burnet OCT) (Ioannes Burnet, 1900–1907) · {unit.stephanus_summary}",
+            "",
+            *_render_picture_block(unit),
+        ]
+    )
 
     emitted_el_anchors: set[str] = set()
     for passage in unit.passages:
-        meta = DIALOGUE_METADATA[passage.dialogue_key]
-        abbr = DIALOGUE_FOLIO_ABBR[passage.dialogue_key]
         sec_head = f"{passage.dialogue_title_el} ({passage.stephanus_range}) — {passage.heading}"
         lines.extend(
             [
@@ -433,20 +456,18 @@ def _render_unit_el_rst(
                 sec_head,
                 "-" * len(sec_head),
                 "",
-                f"*{meta['burnet_vol']} · {meta['tlg_id']}*",
-                "",
             ]
         )
 
         for gp in el_passages_cache[passage.passage_id]:
+            emitted_any = False
             for sec in gp.milestones:
                 anchor = f"stephanus-el-{passage.dialogue_key}-{sec}"
                 if anchor not in emitted_el_anchors:
                     lines.append(f".. _{anchor}:")
                     emitted_el_anchors.add(anchor)
-            if gp.milestones:
-                lines.append("")
-                lines.append(f".. folio:: {abbr} {gp.milestones[-1]}")
+                    emitted_any = True
+            if emitted_any:
                 lines.append("")
             lines.append(gp.text)
             lines.append("")
@@ -512,7 +533,22 @@ def _render_unit_notes_rst(unit: CodexUnitSpec) -> str:
             f"walkthrough :doc:`{unit.demo_doc}`."
         ),
         "",
+        "V. Textual Provenance",
+        "---------------------",
+        "",
     ]
+    seen_dialogues: set[str] = set()
+    for passage in unit.passages:
+        if passage.dialogue_key in seen_dialogues:
+            continue
+        seen_dialogues.add(passage.dialogue_key)
+        meta = DIALOGUE_METADATA[passage.dialogue_key]
+        lines.append(
+            f"- **{meta['title_en']}** (*{meta['title_el']}*): English translation by :person:`Benjamin Jowett <jowett>` "
+            f"(3rd ed., 1892 · {meta['jowett_pg']}); Greek critical text by :person:`John Burnet <burnet>` "
+            f"(*{meta['burnet_vol']}* · ``{meta['tlg_id']}``)."
+        )
+    lines.append("")
     return "\n".join(lines)
 
 

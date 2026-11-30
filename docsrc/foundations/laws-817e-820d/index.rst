@@ -4,6 +4,7 @@
 :title: Dimensional Incommensurability (Lines, Planes & Solids)
 :canonical_id: Laws VII, 817e–820d
 :folio: Laws 817e
+:folios: Laws 817e, Laws 818b, Laws 818e, Laws 819a, Laws 819d, Laws 819e, Laws 820a, Laws 820b, Laws 820c, Laws 820d
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _laws-817e-820d:
@@ -20,22 +21,15 @@ Dimensional Incommensurability (Lines, Planes & Solids)
    :alt: Compass (Tornos), Optical Straight Ray (Kanon) & Three-Dimensional Incommensurability
    :caption: Compass (Tornos), Optical Straight Ray (Kanon) & Three-Dimensional Incommensurability: circle (O, C) of equal radii Q = 1 (Parm. 137e, Phil. 51c), optical diameter [A, O, C], plane diagonal O D (Q = 2), and unfolded cube diagonal O E (Q = 3, Laws VII 819d–820c).
 
-
 VI.5 Commensurable & Incommensurable Lengths, Breadths, and Depths (Laws VII 817e–820d)
 ---------------------------------------------------------------------------------------
 
-*English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1750 (Jowett 3rd ed., 1892)*
-
 .. _stephanus-laws-817e:
-
-.. folio:: Laws 817e
 
 **ATHENIAN:** There still remain three studies suitable for freemen. Arithmetic is one of them; the measurement of length, surface, and depth is the second; and the third has to do with the revolutions of the stars in relation to one another. Not every one has need to toil through all these things in a strictly scientific manner, but only a few, and who they are to be we will hereafter indicate at the end, which will be the proper place; not to know what is necessary for mankind in general, and what is the truth, is disgraceful to every one: and yet to enter into these matters minutely is neither easy, nor at all possible for every one; but there is something in them which is necessary and cannot be set aside, and probably he who made the proverb about God originally had this in view when he said, that 'not even God himself can fight against necessity;' he meant, if I am not mistaken, divine necessity; for as to the human necessities of which the many speak, when they talk in this manner, nothing can be more ridiculous than such an application of the words.
 
 .. _stephanus-laws-818a:
 .. _stephanus-laws-818b:
-
-.. folio:: Laws 818b
 
 **CLEINIAS:** And what necessities of knowledge are there, Stranger, which are divine and not human?
 
@@ -50,8 +44,6 @@ VI.5 Commensurable & Incommensurable Lengths, Breadths, and Depths (Laws VII 817
 .. _stephanus-laws-818c:
 .. _stephanus-laws-818d:
 .. _stephanus-laws-818e:
-
-.. folio:: Laws 818e
 
 **ATHENIAN:** I certainly am afraid of the difficulties to which you allude, but I am still more afraid of those who apply themselves to this sort of knowledge, and apply themselves badly. For entire ignorance is not so terrible or extreme an evil, and is far from being the greatest of all; too much cleverness and too much learning, accompanied with an ill bringing up, are far more fatal.
 
@@ -71,15 +63,11 @@ VI.5 Commensurable & Incommensurable Lengths, Breadths, and Depths (Laws VII 817
 
 .. _stephanus-laws-819a:
 
-.. folio:: Laws 819a
-
 **ATHENIAN:** And what breadth is?
 
 .. _stephanus-laws-819b:
 .. _stephanus-laws-819c:
 .. _stephanus-laws-819d:
-
-.. folio:: Laws 819d
 
 **CLEINIAS:** To be sure.
 
@@ -95,8 +83,6 @@ VI.5 Commensurable & Incommensurable Lengths, Breadths, and Depths (Laws VII 817
 
 .. _stephanus-laws-819e:
 
-.. folio:: Laws 819e
-
 **CLEINIAS:** Undoubtedly.
 
 **ATHENIAN:** But if some things are commensurable and others wholly incommensurable, and you think that all things are commensurable, what is your position in regard to them?
@@ -107,15 +93,11 @@ VI.5 Commensurable & Incommensurable Lengths, Breadths, and Depths (Laws VII 817
 
 .. _stephanus-laws-820a:
 
-.. folio:: Laws 820a
-
 **CLEINIAS:** Quite true.
 
 **ATHENIAN:** But if they are absolutely incommensurable, and yet all of us regard them as commensurable, have we not reason to be ashamed of our compatriots; and might we not say to them: O ye best of Hellenes, is not this one of the things of which we were saying that not to know them is disgraceful, and of which to have a bare knowledge only is no great distinction?
 
 .. _stephanus-laws-820b:
-
-.. folio:: Laws 820b
 
 **CLEINIAS:** Certainly.
 
@@ -123,15 +105,11 @@ VI.5 Commensurable & Incommensurable Lengths, Breadths, and Depths (Laws VII 817
 
 .. _stephanus-laws-820c:
 
-.. folio:: Laws 820c
-
 **CLEINIAS:** What are they?
 
 **ATHENIAN:** The natures of commensurable and incommensurable quantities in their relation to one another. A man who is good for anything ought to be able, when he thinks, to distinguish them; and different persons should compete with one another in asking questions, which will be a far better and more graceful way of passing their time than the old man's game of draughts.
 
 .. _stephanus-laws-820d:
-
-.. folio:: Laws 820d
 
 **CLEINIAS:** I dare say; and these pastimes are not so very unlike a game of draughts.
 

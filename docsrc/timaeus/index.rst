@@ -11,10 +11,10 @@
 :year_label: ca. 360 BCE
 :edition_year: 1892
 :book_theme: classical-serif
-:tracks: English: index | Greek: title-el
+:tracks: English: index | Greek: title-el | Summary: summary
 :excerpt: Timaeus of Locri expounds the mathematical creation of the cosmos: the 34-pitch diatonic scale and means of the World-Soul (31b–36d), and the stereometric assembly of the five regular solids from elementary right triangles (53c–56c).
 :kicker: Dialogue · Stephanus 31b–56c · 2 Passages · 4 Tracks
-:description: Timaeus of Locri weaves the World-Soul from geometric, harmonic, and arithmetic means into a 34-pitch diatonic scale (`31b.
+:description: Timaeus of Locri weaves the World-Soul from geometric, harmonic, and arithmetic means into a 34-pitch diatonic scale (31b–36d) and constructs the five regular solids (53c–56c).
 :card_image: _static/figures/timaeus_world_soul.svg
 
 .. _timaeus:
@@ -61,3 +61,4 @@ Timaeus
    :caption: Title Pages
 
    title-el
+   summary

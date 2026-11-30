@@ -3,7 +3,8 @@
 :type: book
 :title: Definition of Figure as the Limit of Solid
 :canonical_id: Meno 75d–76a
-:folio: Meno 75d
+:folio: Meno 75e
+:folios: Meno 75e, Meno 76a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _meno-75d-76a:
@@ -19,12 +20,8 @@ Definition of Figure as the Limit of Solid
 I.1 Dialectical Definition: Figure as the Limit of Solid (75d–76a)
 ------------------------------------------------------------------
 
-*English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1643 (Jowett 3rd ed., 1892)*
-
 .. _stephanus-meno-75d:
 .. _stephanus-meno-75e:
-
-.. folio:: Meno 75e
 
 **MENO:** But if a person were to say that he does not know what colour is, any more than what figure is--what sort of answer would you have given him?
 
@@ -33,8 +30,6 @@ I.1 Dialectical Definition: Figure as the Limit of Solid (75d–76a)
 **MENO:** Yes, I should; and I believe that I understand your meaning.
 
 .. _stephanus-meno-76a:
-
-.. folio:: Meno 76a
 
 **SOCRATES:** And you would speak of a surface and also of a solid, as for example in geometry.
 
