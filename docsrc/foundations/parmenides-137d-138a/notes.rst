@@ -24,9 +24,15 @@ I. Exact Geometric & Symbolic Reconstruction
 II. Literal Greek Mathematical Philology (*Contra Paraphrasim*)
 ---------------------------------------------------------------
 
-- **Parmenides 137e3–4 — οὗ ἂν τὸ μέσον ἀμφοῖν τοῖν ἐσχάτοιν ἐπίπροσθεν ᾖ**: :person:`Jowett <jowett>` translates *'that of which the middle intercepts the view of the extremes'*. As :person:`Heath <heath>` (:cite:`Euclid Vol. I, pp. 165–166 <heath:euclid:1926>`; ``plato:parm:137E``) and :person:`Proclus <proclus>` (:cite:`Friedlein 109.21 <proclus:in-euclidem>`; ``plato:parmenides:137e``) observe, Euclid deliberately replaced Plato's optical *ἐπίπροσθεν* (which appeals to visual rays) with the purely intrinsic geometric definition *ἥτις ἐξ ἴσου τοῖς ἐφ’ ἑαυτῆς σημείοις κεῖται* ('a line which lies evenly with the points on itself', :cite:`I, Def. 4 <euclid:I.def.4>`), while retaining the optical principle as Postulate 1 of Euclid's *Optics*!
+- **Parmenides 137e3–4 — οὗ ἂν τὸ μέσον ἀμφοῖν τοῖν ἐσχάτοιν ἐπίπροσθεν ᾖ**: :person:`Jowett <jowett>` translates *'that of which the middle intercepts the view of the extremes'. As :person:`Heath <heath>` (:cite:`Euclid Vol. I, pp. 165–166 <heath:euclid:1926>`; ``plato:parm:137E``) and :person:`Proclus <proclus>` (:cite:`Friedlein 109.21 <proclus:in-euclidem>`; ``plato:parmenides:137e``) observe, Euclid deliberately replaced Plato's optical *ἐπίπροσθεν* (which appeals to visual rays) with the purely intrinsic geometric definition *ἥτις ἐξ ἴσου τοῖς ἐφ’ ἑαυτῆς σημείοις κεῖται* ('a line which lies evenly with the points on itself', :cite:`I, Def. 4 <euclid:I.def.4>`), while retaining the optical principle as Postulate 1 of Euclid's *Optics*!
 
 III. Executable Symbolic Verification
 -------------------------------------
 
 In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions live in ``src/geometor/plato/`` and :doc:`/demos/index`.
+
+Textual Provenance
+------------------
+
+- **English Track**: English translation by :person:`Benjamin Jowett <jowett>` (3rd ed., 1892) · Project Gutenberg #1687.
+- **Greek Track**: :person:`John Burnet <burnet>`, *Platonis Opera*, Tomus II (Oxford, 1901; 2nd ed. 1910) · ``tlg0059.tlg009``.

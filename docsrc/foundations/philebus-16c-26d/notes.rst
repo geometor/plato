@@ -27,3 +27,9 @@ III. Executable Symbolic Verification
 -------------------------------------
 
 In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions live in ``src/geometor/plato/`` and :doc:`/demos/index`.
+
+Textual Provenance
+------------------
+
+- **English Track**: English translation by :person:`Benjamin Jowett <jowett>` (3rd ed., 1892) · Project Gutenberg #1744.
+- **Greek Track**: :person:`John Burnet <burnet>`, *Platonis Opera*, Tomus II (Oxford, 1901; 2nd ed. 1910) · ``tlg0059.tlg010``.

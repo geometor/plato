@@ -3,7 +3,8 @@
 :type: book
 :title: Slave-Boy Square Doubling & Anamnesis
 :canonical_id: Meno 82b–85b
-:folio: Meno 82b
+:folio: Meno 81e
+:folios: Meno 81e, Meno 82a, Meno 82b, Meno 82c, Meno 82d, Meno 82e, Meno 83a, Meno 83b, Meno 83c, Meno 83d, Meno 83e, Meno 84a, Meno 84b, Meno 84c, Meno 84d, Meno 84e, Meno 85a, Meno 85b, Meno 85c, Meno 85d
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _meno-82b-85b:
@@ -17,12 +18,6 @@ Slave-Boy Square Doubling & Anamnesis
 
 .. rubric:: Anamnesis & Doubling the Square by the Diagonal (81e–85d)
 
-.. epigraph::
-
-   *«ἔστιν γὰρ σχήματος τοῦτο ὃ μόνον τῶν ὄντων τυγχάνει χρώματι ἀεὶ ἑπόμενον…»*
-
-   “Every figure is that in which the solid terminates; which I may sum up by saying that figure is the limit of solid.” — **Meno 76a4–7**
-
 .. picture:: /_static/figures/meno_diagonal_doubling.svg
    :alt: Socrates' Geometric Demonstration in Meno 82b–85b
    :caption: Socrates' Geometric Demonstration in Meno 82b–85b: the 2×2 given square < A B C D > (Q = 4), the 4×4 fourfold square < A E F G > (Q = 16), the 3×3 nine-foot trial < A M N P > (Q = 9), and the inscribed diagonal square < B H K D > (Q = 8).
@@ -32,11 +27,7 @@ Slave-Boy Square Doubling & Anamnesis
 I.2 Anamnesis & Doubling the Square by the Diagonal (81e–85d)
 -------------------------------------------------------------
 
-*English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1643 (Jowett 3rd ed., 1892)*
-
 .. _stephanus-meno-81e:
-
-.. folio:: Meno 81e
 
 And therefore we ought not to listen to this sophistical argument about the impossibility of enquiry: for it will make us idle; and is sweet only to the sluggard; but the other saying will make us active and inquisitive. In that confiding, I will gladly enquire with you into the nature of virtue.
 
@@ -49,8 +40,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 **SOCRATES:** It will be no easy matter, but I will try to please you to the utmost of my power. Suppose that you call one of your numerous attendants, that I may demonstrate on him.
 
 .. _stephanus-meno-82a:
-
-.. folio:: Meno 82a
 
 **MENO:** Certainly. Come hither, boy.
 
@@ -65,8 +54,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 **SOCRATES:** Tell me, boy, do you know that a figure like this is a square?
 
 .. _stephanus-meno-82b:
-
-.. folio:: Meno 82b
 
 **BOY:** I do.
 
@@ -88,8 +75,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 
 .. _stephanus-meno-82c:
 
-.. folio:: Meno 82c
-
 **SOCRATES:** But since this side is also of two feet, there are twice two feet?
 
 **BOY:** There are.
@@ -107,8 +92,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 **BOY:** Yes.
 
 .. _stephanus-meno-82d:
-
-.. folio:: Meno 82d
 
 **SOCRATES:** And of how many feet will that be?
 
@@ -128,8 +111,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 
 .. _stephanus-meno-82e:
 
-.. folio:: Meno 82e
-
 **SOCRATES:** He only guesses that because the square is double, the line is double.
 
 **MENO:** True.
@@ -148,8 +129,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 
 .. _stephanus-meno-83a:
 
-.. folio:: Meno 83a
-
 **SOCRATES:** Let us describe such a figure: Would you not say that this is the figure of eight feet?
 
 **BOY:** Yes.
@@ -167,8 +146,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 **BOY:** No, indeed.
 
 .. _stephanus-meno-83b:
-
-.. folio:: Meno 83b
 
 **SOCRATES:** But how much?
 
@@ -190,8 +167,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 
 .. _stephanus-meno-83c:
 
-.. folio:: Meno 83c
-
 **BOY:** Yes.
 
 **SOCRATES:** Good; and is not a space of eight feet twice the size of this, and half the size of the other?
@@ -210,8 +185,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 
 .. _stephanus-meno-83d:
 
-.. folio:: Meno 83d
-
 **BOY:** It ought.
 
 **SOCRATES:** Try and see if you can tell me how much it will be.
@@ -227,8 +200,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 **BOY:** That is evident.
 
 .. _stephanus-meno-83e:
-
-.. folio:: Meno 83e
 
 **SOCRATES:** And how much are three times three feet?
 
@@ -252,8 +223,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 
 .. _stephanus-meno-84a:
 
-.. folio:: Meno 84a
-
 **SOCRATES:** Is he not better off in knowing his ignorance?
 
 **MENO:** I think that he is.
@@ -261,8 +230,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 **SOCRATES:** If we have made him doubt, and given him the 'torpedo's shock,' have we done him any harm?
 
 .. _stephanus-meno-84b:
-
-.. folio:: Meno 84b
 
 **MENO:** I think not.
 
@@ -288,8 +255,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 
 .. _stephanus-meno-84c:
 
-.. folio:: Meno 84c
-
 **SOCRATES:** And a third, which is equal to either of them?
 
 **BOY:** Yes.
@@ -309,8 +274,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 **SOCRATES:** But it ought to have been twice only, as you will remember.
 
 .. _stephanus-meno-84d:
-
-.. folio:: Meno 84d
 
 **BOY:** True.
 
@@ -332,8 +295,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 
 .. _stephanus-meno-84e:
 
-.. folio:: Meno 84e
-
 **SOCRATES:** And how many spaces are there in this section?
 
 **BOY:** Four.
@@ -345,8 +306,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 **SOCRATES:** And four is how many times two?
 
 .. _stephanus-meno-85a:
-
-.. folio:: Meno 85a
 
 **BOY:** Twice.
 
@@ -370,8 +329,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 
 .. _stephanus-meno-85b:
 
-.. folio:: Meno 85b
-
 **MENO:** Yes, they were all his own.
 
 **SOCRATES:** And yet, as we were just now saying, he did not know?
@@ -390,8 +347,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 
 .. _stephanus-meno-85c:
 
-.. folio:: Meno 85c
-
 **MENO:** I dare say.
 
 **SOCRATES:** Without any one teaching him he will recover his knowledge for himself, if he is only asked questions?
@@ -403,8 +358,6 @@ And therefore we ought not to listen to this sophistical argument about the impo
 **MENO:** True.
 
 .. _stephanus-meno-85d:
-
-.. folio:: Meno 85d
 
 **SOCRATES:** And this knowledge which he now has must he not either have acquired or always possessed?
 

@@ -3,7 +3,8 @@
 :type: book
 :title: Beginning, Middle, Extremes & Figure
 :canonical_id: Parmenides 145a–b
-:folio: Parm. 145a
+:folio: Parm. 145b
+:folios: Parm. 145b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _parmenides-145a-b:
@@ -15,16 +16,11 @@ Beginning, Middle, Extremes & Figure
 
 .. rubric:: Second Hypothesis: Whole, Parts, Limits & Extremes (Parm. 145a–b)
 
-
 VI.2 Beginning, Middle, Extremes & Figure: Second Hypothesis (Parm. 145a–b)
 ---------------------------------------------------------------------------
 
-*English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1687 (Jowett 3rd ed., 1892)*
-
 .. _stephanus-parmenides-145a:
 .. _stephanus-parmenides-145b:
-
-.. folio:: Parm. 145b
 
 Further, inasmuch as the parts are parts of a whole, the one, as a whole, will be limited; for are not the parts contained by the whole?
 
