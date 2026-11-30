@@ -63,7 +63,7 @@ Key Features
 
       **58 Cross-Corpus Citations**
 
-      Follow Plato's mathematical terminology and propositions across Euclid's *Elements*, Proclus's *Commentary*, Aristotle, Pacioli, and Hoenen through the :doc:`Master Stephanus Concordance <concordance>`.
+      Follow Plato's mathematical terminology and propositions across Euclid's *Elements*, Proclus's *Commentary*, Aristotle, Pacioli, and Hoenen through the :doc:`Master Stephanus Concordance </concordance/index>`.
 
 Reference & Project
 -------------------
@@ -74,7 +74,7 @@ Reference & Project
 
       .. rubric:: Scholarly Apparatus
 
-      * :doc:`Master Stephanus Concordance <concordance>` — Cross-corpus reconciliation of all 58 Platonic mathematical citations
+      * :doc:`Master Stephanus Concordance </concordance/index>` — Cross-corpus reconciliation of all 58 Platonic mathematical citations
       * :doc:`Glossary <glossary>` — Polytonic Greek, Scholastic Latin, and geometric lexicon
       * :doc:`People <people/index>` & :doc:`Bibliography </bibliography/index>` — Biographical profiles and critical editions (Burnet OCT, Jowett)
 
@@ -96,7 +96,7 @@ Reference & Project
    republic/index
    timaeus/index
    foundations/index
-   concordance
+   concordance/index
    glossary
    people/index
    bibliography/index

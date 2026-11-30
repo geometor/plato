@@ -241,27 +241,262 @@
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/euclid-elements": {
+      "id": "concordance/euclid-elements",
+      "docname": "concordance/euclid-elements",
+      "type": "reference",
+      "title": "Euclid Elements",
+      "url": "https://geometor.github.io/plato/concordance/euclid-elements.html",
+      "kicker": "GEOMETOR • plato",
+      "description": "Euclid of Alexandria — Στοιχεῖα — The Thirteen Books of Euclid’s Elements (ed. Heiberg 1883–1888; trans. Heath 1926) (ca. 300 BCE) Euclid of Alexandria — Στοιχεῖα — The Thirteen Books of Euclid’s Elements (ed.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image_alt": "Euclid Elements",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "concordance/euclid-i-47": {
+      "id": "concordance/euclid-i-47",
+      "docname": "concordance/euclid-i-47",
+      "type": "reference",
+      "title": "Euclid I 47",
+      "url": "https://geometor.github.io/plato/concordance/euclid-i-47.html",
+      "kicker": "GEOMETOR • plato",
+      "description": "Euclid — Elements, Book I, Proposition 47 (Pythagorean Theorem) (ca. 300 BCE) Euclid — Elements, Book I, Proposition 47 (Pythagorean Theorem) - Citation Key: euclid:I.47 | Locus: I.47 - Significance: General…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image_alt": "Euclid I 47",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "euclid_i_47"
+      },
+      "labels": [
+        "cite-euclid-i-47"
+      ]
+    },
+    "concordance/euclid-i-def-13": {
+      "id": "concordance/euclid-i-def-13",
+      "docname": "concordance/euclid-i-def-13",
+      "type": "reference",
+      "title": "Euclid I Def 13",
+      "url": "https://geometor.github.io/plato/concordance/euclid-i-def-13.html",
+      "kicker": "GEOMETOR • plato",
+      "description": "Euclid — Elements, Book I, Definitions 13–14 & Book XI, Definition 2 (Boundary, Figure & Solid) (ca. 300 BCE) Euclid — Elements, Book I, Definitions 13–14 & Book XI, Definition 2 (Boundary, Figure & Solid)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image_alt": "Euclid I Def 13",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "euclid_i_def_13"
+      },
+      "labels": [
+        "cite-euclid-i-def-13"
+      ]
+    },
+    "concordance/euclid-ii-11": {
+      "id": "concordance/euclid-ii-11",
+      "docname": "concordance/euclid-ii-11",
+      "type": "reference",
+      "title": "Euclid Ii 11",
+      "url": "https://geometor.github.io/plato/concordance/euclid-ii-11.html",
+      "kicker": "GEOMETOR • plato",
+      "description": "Euclid — Elements, Book II, Proposition 11 & Book VI, Proposition 30 (Extreme and Mean Ratio) (ca. 300 BCE) Euclid — Elements, Book II, Proposition 11 & Book VI, Proposition 30 (Extreme and Mean Ratio)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image_alt": "Euclid Ii 11",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "euclid_ii_11"
+      },
+      "labels": [
+        "cite-euclid-ii-11"
+      ]
+    },
+    "concordance/euclid-ii-14": {
+      "id": "concordance/euclid-ii-14",
+      "docname": "concordance/euclid-ii-14",
+      "type": "reference",
+      "title": "Euclid Ii 14",
+      "url": "https://geometor.github.io/plato/concordance/euclid-ii-14.html",
+      "kicker": "GEOMETOR • plato",
+      "description": "Euclid — Elements, Book II, Proposition 14 & Book VI, Proposition 13 (Quadrature & Mean Proportional) (ca. 300 BCE) Euclid — Elements, Book II, Proposition 14 & Book VI, Proposition 13 (Quadrature & Mean…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image_alt": "Euclid Ii 14",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "euclid_ii_14"
+      },
+      "labels": [
+        "cite-euclid-ii-14"
+      ]
+    },
+    "concordance/euclid-vi-28": {
+      "id": "concordance/euclid-vi-28",
+      "docname": "concordance/euclid-vi-28",
+      "type": "reference",
+      "title": "Euclid Vi 28",
+      "url": "https://geometor.github.io/plato/concordance/euclid-vi-28.html",
+      "kicker": "GEOMETOR • plato",
+      "description": "Euclid — Elements, Book VI, Propositions 27–28 (Elliptic Application of Areas & Diorismos) (ca. 300 BCE) Euclid — Elements, Book VI, Propositions 27–28 (Elliptic Application of Areas & Diorismos) - Citation…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image_alt": "Euclid Vi 28",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "euclid_vi_28"
+      },
+      "labels": [
+        "cite-euclid-vi-28"
+      ]
+    },
+    "concordance/heath-euclid-1926": {
+      "id": "concordance/heath-euclid-1926",
+      "docname": "concordance/heath-euclid-1926",
+      "type": "reference",
+      "title": "Heath Euclid 1926",
+      "url": "https://geometor.github.io/plato/concordance/heath-euclid-1926.html",
+      "kicker": "GEOMETOR • plato",
+      "description": "Heath, Sir Thomas Little — The Thirteen Books of Euclid’s Elements, 2nd ed., 3 vols. (Cambridge University Press, 1926) (ca. 300 BCE) Heath, Sir Thomas Little — The Thirteen Books of Euclid’s Elements, 2nd…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image_alt": "Heath Euclid 1926",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "heath_euclid_1926"
+      },
+      "labels": [
+        "cite-heath-euclid-1926"
+      ]
+    },
+    "concordance/hoenen-noetica-1952": {
+      "id": "concordance/hoenen-noetica-1952",
+      "docname": "concordance/hoenen-noetica-1952",
+      "type": "reference",
+      "title": "Hoenen Noetica 1952",
+      "url": "https://geometor.github.io/plato/concordance/hoenen-noetica-1952.html",
+      "kicker": "GEOMETOR • plato",
+      "description": "Hoenen, Petrus H. J., S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis (Rome: Analecta Gregoriana 63, 1954) (1952) Hoenen, Petrus H. J., S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image_alt": "Hoenen Noetica 1952",
+      "facets": {
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952",
+        "edition_year": "1954",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hoenen_noetica_1952"
+      },
+      "labels": [
+        "cite-hoenen-noetica-1952"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "apparatus",
       "title": "Master Stephanus Concordance",
-      "url": "https://geometor.github.io/plato/concordance.html",
+      "url": "https://geometor.github.io/plato/concordance/",
       "kicker": "GEOMETOR • plato",
       "description": "This concordance reconciles every plato: citation across the six sister repositories of the GEOMETOR Digital Scriptorium (36 canonical citation keys spanning 58 repository-level declarations and 63 apparatus files in geometor/euclid…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Master Stephanus Concordance",
       "labels": [
-        "concordance",
-        "cite-euclid-elements",
-        "cite-euclid-i-def-13",
-        "cite-euclid-i-47",
-        "cite-euclid-ii-11",
-        "cite-euclid-ii-14",
-        "cite-euclid-vi-28",
-        "cite-heath-euclid-1926",
-        "cite-hoenen-noetica-1952",
+        "concordance"
+      ]
+    },
+    "concordance/knorr-evolution-1975": {
+      "id": "concordance/knorr-evolution-1975",
+      "docname": "concordance/knorr-evolution-1975",
+      "type": "reference",
+      "title": "Knorr Evolution 1975",
+      "url": "https://geometor.github.io/plato/concordance/knorr-evolution-1975.html",
+      "kicker": "GEOMETOR • plato",
+      "description": "Knorr, Wilbur Richard — The Evolution of the Euclidean Elements: A Study of the Theory of Incommensurable Magnitudes and Its (1975) Knorr, Wilbur Richard — The Evolution of the Euclidean Elements: A Study of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image_alt": "Knorr Evolution 1975",
+      "facets": {
+        "year": "1975",
+        "year_sort": 1975,
+        "year_display": "1975",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "knorr_evolution_1975"
+      },
+      "labels": [
         "cite-knorr-evolution-1975"
       ]
     },
@@ -2205,6 +2440,7 @@
         ]
       },
       "labels": [
+        "republic-summary",
         "republic-509d-511e-summary"
       ]
     },
@@ -2536,10 +2772,7 @@
           "English",
           "Greek"
         ]
-      },
-      "labels": [
-        "republic-summary"
-      ]
+      }
     },
     "republic/title-el": {
       "id": "republic/title-el",
@@ -2585,6 +2818,9 @@
         "languages": [
           "Greek"
         ]
+      },
+      "bib": {
+        "citation_key": "burnet_oct_perseus"
       },
       "labels": [
         "source-burnet-oct-perseus"
@@ -2866,6 +3102,9 @@
         "languages": [
           "English"
         ]
+      },
+      "bib": {
+        "citation_key": "jowett_1892_gutenberg"
       },
       "labels": [
         "source-jowett-1892-gutenberg"
@@ -3511,16 +3750,16 @@
     "bibliography": "bibliography/index",
     "cite-jowett-dialogues-1892": "bibliography/jowett-dialogues-1892",
     "cite-taylor-timaeus-1928": "bibliography/taylor-timaeus-1928",
-    "concordance": "concordance",
-    "cite-euclid-elements": "concordance",
-    "cite-euclid-i-def-13": "concordance",
-    "cite-euclid-i-47": "concordance",
-    "cite-euclid-ii-11": "concordance",
-    "cite-euclid-ii-14": "concordance",
-    "cite-euclid-vi-28": "concordance",
-    "cite-heath-euclid-1926": "concordance",
-    "cite-hoenen-noetica-1952": "concordance",
-    "cite-knorr-evolution-1975": "concordance",
+    "cite-euclid-elements": "concordance/euclid-elements",
+    "cite-euclid-i-47": "concordance/euclid-i-47",
+    "cite-euclid-i-def-13": "concordance/euclid-i-def-13",
+    "cite-euclid-ii-11": "concordance/euclid-ii-11",
+    "cite-euclid-ii-14": "concordance/euclid-ii-14",
+    "cite-euclid-vi-28": "concordance/euclid-vi-28",
+    "cite-heath-euclid-1926": "concordance/heath-euclid-1926",
+    "cite-hoenen-noetica-1952": "concordance/hoenen-noetica-1952",
+    "concordance": "concordance/index",
+    "cite-knorr-evolution-1975": "concordance/knorr-evolution-1975",
     "demos": "demos/index",
     "foundations": "foundations/index",
     "foundations-index": "foundations/index",
@@ -3889,6 +4128,7 @@
     "stephanus-republic-511e": "republic/509d-511e/index",
     "republic-509d-511e-notes": "republic/509d-511e/notes",
     "republic-notes": "republic/509d-511e/notes",
+    "republic-summary": "republic/509d-511e/summary",
     "republic-509d-511e-summary": "republic/509d-511e/summary",
     "republic-525a-534e-el": "republic/522c-534e/greek",
     "stephanus-el-republic-525a": "republic/522c-534e/greek",
@@ -4013,7 +4253,6 @@
     "republic-546b-d-summary": "republic/546b-d/summary",
     "republic": "republic/index",
     "republic-index": "republic/index",
-    "republic-summary": "republic/summary",
     "republic-title-el": "republic/title-el",
     "source-burnet-oct-perseus": "sources/burnet-oct-perseus",
     "cite-burnet-opera-1900": "sources/burnet-opera-1900",
