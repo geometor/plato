@@ -13,6 +13,9 @@
 :book_theme: classical-serif
 :tracks: English: index | Greek: title-el
 :excerpt: The late Platonic foundations of mathematical ontology and education: optical straightness and roundness (Parmenides 137d–138a, 145a–b), Limit (peras) and pure geometrical beauty (Philebus 16c–26d, 51b–52c), and linear, planar, and solid incommensurability (Laws VII 817e–820d).
+:kicker: Thematic Anthology · 5 Passages · 4 Tracks
+:description: Late dialogues probing the optical definition of straightness and roundness in Parmenides (`137d.
+:card_image: _static/figures/foundations_peras_compass.svg
 
 .. _foundations:
 .. _foundations-index:
