@@ -76,7 +76,7 @@ Reference & Project
 
       * :doc:`Master Stephanus Concordance <concordance>` — Cross-corpus reconciliation of all 58 Platonic mathematical citations
       * :doc:`Glossary <glossary>` — Polytonic Greek, Scholastic Latin, and geometric lexicon
-      * :doc:`People <people/index>` & :doc:`Bibliography <bibliography>` — Biographical profiles and critical editions (Burnet OCT, Jowett)
+      * :doc:`People <people/index>` & :doc:`Bibliography </bibliography/index>` — Biographical profiles and critical editions (Burnet OCT, Jowett)
 
    .. container:: home-col
 
@@ -99,7 +99,7 @@ Reference & Project
    concordance
    glossary
    people/index
-   bibliography
+   bibliography/index
    usage/index
    about/index
    demos/index
