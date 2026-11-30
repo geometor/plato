@@ -17,6 +17,7 @@
       "type": "article",
       "title": "Burnet’s Oxford Classical Text (1900–1907), Jowett (1892) & Stephanus Citations",
       "url": "https://geometor.github.io/plato/about/burnet-and-jowett.html",
+      "kicker": "GEOMETOR • plato",
       "description": "All scholarly citations to Plato across classical philology, history of mathematics, and the GEOMETOR ecosystem refer to the three-volume Greek-Latin edition printed in Geneva in 1578 by Henri Estienne (Henricus Stephanus, Platonis opera…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -31,6 +32,7 @@
       "type": "article",
       "title": "About",
       "url": "https://geometor.github.io/plato/about/",
+      "kicker": "GEOMETOR • plato",
       "description": "geometor/plato (Loci Mathematici et Geometrici) reconstructs the foundational mathematical and geometric passages across seven pivotal dialogues of Plato of Athens (c. 428–347 BC)—the intellectual crucible of the fourth-century Athenian…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -46,6 +48,7 @@
       "type": "apparatus",
       "title": "Bibliography",
       "url": "https://geometor.github.io/plato/bibliography.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Authoritative editions, Euclidean propositions, ancient commentaries, and modern mathematical histories (30 entries) cited across Mathematical & Geometric Dialogues.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -90,6 +93,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/plato/changelog.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Rebuilt codex documentation with photon-platform/publish v0.4.6 so every inline .euclid-graphic SVG carries explicit viewBox pixel dimensions, per-diagram scoped <style> rules, and Nocturnal Codex dark/light theme parity.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -101,6 +105,7 @@
       "type": "apparatus",
       "title": "Master Stephanus Concordance",
       "url": "https://geometor.github.io/plato/concordance.html",
+      "kicker": "GEOMETOR • plato",
       "description": "This concordance reconciles every plato: citation across the six sister repositories of the GEOMETOR Digital Scriptorium (36 canonical citation keys spanning 58 repository-level declarations and 63 apparatus files in geometor/euclid…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -115,6 +120,7 @@
       "type": "article",
       "title": "Demos",
       "url": "https://geometor.github.io/plato/demos/",
+      "kicker": "GEOMETOR • plato",
       "description": "In strict accordance with GEOMETOR’s Content / Code Separation, the historical Book Codex (/index) contains zero embedded Python scripts. All executable constructions live in the geometor.plato Python package and runnable demos/.py…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -131,7 +137,7 @@
       "title": "Dialogues on Measure & Proportion",
       "url": "https://geometor.github.io/plato/foundations/",
       "subtitle": "Parmenides, Philebus & Laws VII — Straightness, Limit & Incommensurability",
-      "kicker": "Thematic Anthology · 5 Passages · 4 Tracks",
+      "kicker": "GEOMETOR • plato",
       "hero_kicker": "Thematic Anthology · 5 Passages · 4 Tracks",
       "description": "Late dialogues probing the optical definition of straightness and roundness in Parmenides (`137d. /home/runner/work/plato/plato/docsrc/foundations/index.rst:17: (WARNING/2) Inline interpreted text or phrase reference start-string without…",
       "description_source": "meta",
@@ -144,7 +150,11 @@
         "year_sort": -360,
         "year_label": "ca. 360 BCE",
         "year_display": "ca. 360 BCE",
-        "edition_year": "1892"
+        "edition_year": "1892",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "foundations",
@@ -159,11 +169,18 @@
       "type": "el",
       "title": "Incommensurability — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/foundations/laws-817e-820d/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus V (Oxford, 1907) · tlg0059.tlg034",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/foundations_peras_compass.svg",
       "image_alt": "Compass, Optical Straight Ray & Three-Dimensional Incommensurability",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "laws-817e-820d-el",
         "foundations-el",
@@ -190,11 +207,18 @@
       "type": "section",
       "title": "Dimensional Incommensurability (Lines, Planes & Solids)",
       "url": "https://geometor.github.io/plato/foundations/laws-817e-820d/",
+      "kicker": "GEOMETOR • plato",
       "description": "English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1750 (Jowett 3rd ed., 1892)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/foundations_peras_compass.svg",
       "image_alt": "Compass (Tornos), Optical Straight Ray (Kanon) & Three-Dimensional Incommensurability",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "laws-817e-820d",
         "laws-817e-820d-en",
@@ -222,11 +246,18 @@
       "type": "notes",
       "title": "Incommensurability — Notes",
       "url": "https://geometor.github.io/plato/foundations/laws-817e-820d/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In geometor.plato.constructions.construct_compass_and_peras (see /demos/index), the three foundational motifs of Parmenides, Philebus, and Laws VII are unified in a single compass-and-straightedge plate (foundations_peras_compass.svg):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/foundations_peras_compass.svg",
       "image_alt": "Compass (Tornos), Optical Straight Ray (Kanon) & Three-Dimensional Incommensurability",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "laws-817e-820d-notes",
         "foundations-notes"
@@ -238,11 +269,18 @@
       "type": "summary",
       "title": "Incommensurability — Summary",
       "url": "https://geometor.github.io/plato/foundations/laws-817e-820d/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Unit VI gathers the late-Platonic axiomatic, ontological, aesthetic, and pedagogical foundations of geometry across Parmenides, Philebus, and Laws Book VII:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/foundations_peras_compass.svg",
       "image_alt": "Three-Dimensional Incommensurability",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "laws-817e-820d-summary",
         "foundations-summary"
@@ -254,10 +292,17 @@
       "type": "el",
       "title": "Round & Straight — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/foundations/parmenides-137d-138a/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus II (Oxford, 1901; 2nd ed. 1910) · tlg0059.tlg009",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Round & Straight — Greek (Burnet OCT)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "parmenides-137d-138a-el",
         "stephanus-el-parmenides-137d",
@@ -271,10 +316,17 @@
       "type": "section",
       "title": "Round Equidistance & Optical Straightness",
       "url": "https://geometor.github.io/plato/foundations/parmenides-137d-138a/",
+      "kicker": "GEOMETOR • plato",
       "description": "English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1687 (Jowett 3rd ed., 1892)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Round Equidistance & Optical Straightness",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "parmenides-137d-138a",
         "parmenides-137d-138a-en",
@@ -289,10 +341,17 @@
       "type": "notes",
       "title": "Round & Straight — Notes",
       "url": "https://geometor.github.io/plato/foundations/parmenides-137d-138a/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Equidistant Circle & Optical Straight Line (Parmenides 137e, 145b):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Round & Straight — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "parmenides-137d-138a-notes"
       ]
@@ -303,10 +362,17 @@
       "type": "summary",
       "title": "Round & Straight — Summary",
       "url": "https://geometor.github.io/plato/foundations/parmenides-137d-138a/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Unit VI gathers the late-Platonic axiomatic, ontological, aesthetic, and pedagogical foundations of geometry across Parmenides, Philebus, and Laws Book VII:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Round & Straight — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "parmenides-137d-138a-summary"
       ]
@@ -317,10 +383,17 @@
       "type": "el",
       "title": "Extremes & Figure — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/foundations/parmenides-145a-b/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus II (Oxford, 1901; 2nd ed. 1910) · tlg0059.tlg009",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Extremes & Figure — Greek (Burnet OCT)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "parmenides-145a-b-el",
         "stephanus-el-parmenides-145a",
@@ -333,10 +406,17 @@
       "type": "section",
       "title": "Beginning, Middle, Extremes & Figure",
       "url": "https://geometor.github.io/plato/foundations/parmenides-145a-b/",
+      "kicker": "GEOMETOR • plato",
       "description": "English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1687 (Jowett 3rd ed., 1892)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Beginning, Middle, Extremes & Figure",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "parmenides-145a-b",
         "parmenides-145a-b-en",
@@ -350,10 +430,17 @@
       "type": "notes",
       "title": "Extremes & Figure — Notes",
       "url": "https://geometor.github.io/plato/foundations/parmenides-145a-b/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In Parmenides 145a–b, Plato establishes that containment implies limitation: that which contains is a limit (peras). This passage provides the philosophical foundation for Euclidean containment:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Extremes & Figure — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "parmenides-145a-b-notes"
       ]
@@ -364,10 +451,17 @@
       "type": "summary",
       "title": "Extremes & Figure — Summary",
       "url": "https://geometor.github.io/plato/foundations/parmenides-145a-b/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In the Second Hypothesis of the Parmenides, Plato deduces that whatever is a whole composed of parts must possess limits (perata), extremes (eschata), and a beginning, middle, and end—thereby grounding the necessity of geometric figure…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Extremes & Figure — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "parmenides-145a-b-summary"
       ]
@@ -378,10 +472,17 @@
       "type": "el",
       "title": "Limit & Unlimited — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/foundations/philebus-16c-26d/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus II (Oxford, 1901; 2nd ed. 1910) · tlg0059.tlg010",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Limit & Unlimited — Greek (Burnet OCT)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "philebus-16c-26d-el",
         "stephanus-el-philebus-16c",
@@ -444,10 +545,17 @@
       "type": "section",
       "title": "Limit (Peras), Unlimited (Apeiron) & Measure",
       "url": "https://geometor.github.io/plato/foundations/philebus-16c-26d/",
+      "kicker": "GEOMETOR • plato",
       "description": "English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1744 (Jowett 3rd ed., 1892)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Limit (Peras), Unlimited (Apeiron) & Measure",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "philebus-16c-26d",
         "philebus-16c-26d-en",
@@ -511,10 +619,17 @@
       "type": "notes",
       "title": "Limit & Unlimited — Notes",
       "url": "https://geometor.github.io/plato/foundations/philebus-16c-26d/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Philebus 25a7–b1 — ὁπόσα… ἀριθμὸν πρὸς ἀριθμὸν ἢ μέτρον πρὸς μέτρον: Notice Plato’s deliberate disjunction: number to number (ἀριθμὸς πρὸς ἀριθμόν, commensurable rational ratios of discrete arithmetic) or measure to measure (μέτρον πρὸς…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Limit & Unlimited — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "philebus-16c-26d-notes"
       ]
@@ -525,10 +640,17 @@
       "type": "summary",
       "title": "Limit & Unlimited — Summary",
       "url": "https://geometor.github.io/plato/foundations/philebus-16c-26d/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In Philebus 16c–26d, Socrates establishes Limit (πέρας—the equal, double, and every exact ratio of number to number or measure to measure) and the Unlimited (ἄπειρον—the indeterminate continuum of more and less) as the universal…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Limit & Unlimited — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "philebus-16c-26d-summary"
       ]
@@ -539,10 +661,17 @@
       "type": "el",
       "title": "Pure Beauty — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/foundations/philebus-51b-52c/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus II (Oxford, 1901; 2nd ed. 1910) · tlg0059.tlg010",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Pure Beauty — Greek (Burnet OCT)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "philebus-51b-52c-el",
         "stephanus-el-philebus-51b",
@@ -560,10 +689,17 @@
       "type": "section",
       "title": "Pure Geometric Beauty by Compass & Rule",
       "url": "https://geometor.github.io/plato/foundations/philebus-51b-52c/",
+      "kicker": "GEOMETOR • plato",
       "description": "English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1744 (Jowett 3rd ed., 1892)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Pure Geometric Beauty by Compass & Rule",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "philebus-51b-52c",
         "philebus-51b-52c-en",
@@ -582,10 +718,17 @@
       "type": "notes",
       "title": "Pure Beauty — Notes",
       "url": "https://geometor.github.io/plato/foundations/philebus-51b-52c/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Compass (Tornos) & Straightedge (Kanōn) Pure Beauty (Philebus 51c):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Pure Beauty — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "philebus-51b-52c-notes"
       ]
@@ -596,10 +739,17 @@
       "type": "summary",
       "title": "Pure Beauty — Summary",
       "url": "https://geometor.github.io/plato/foundations/philebus-51b-52c/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Limit (Peras), Unlimited (Apeiron) & Pure Constructive Beauty (Philebus 16c–26d, 51b–52c): At 51b–52c, Socrates defines pure, non-relative beauty: surfaces and solids constructed cleanly by compass and straightedge (τόρνοις… καὶ κανόσι).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Pure Beauty — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "philebus-51b-52c-summary"
       ]
@@ -611,12 +761,17 @@
       "title": "Διάλογοι περὶ Μέτρου καὶ Συμμετρίας",
       "url": "https://geometor.github.io/plato/foundations/title-el.html",
       "subtitle": "Παρμενίδης · Φίληβος · Νόμοι Ζʹ (ed. J. Burnet, OCT)",
+      "kicker": "GEOMETOR • plato",
       "description": "«καὶ γὰρ εὐθύ γε, οἶμαι, ἐστὶν οὗ ἂν τὸ μέσον ἀμφοῖν τοῖν ἐσχάτοιν ἐπίπροσθεν ᾖ.» — Παρμενίδης 137e3–4",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Διάλογοι περὶ Μέτρου καὶ Συμμετρίας",
       "facets": {
-        "author": "Πλάτων ὁ Ἀθηναῖος"
+        "author": "Πλάτων ὁ Ἀθηναῖος",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "foundations-title-el"
@@ -628,6 +783,7 @@
       "type": "apparatus",
       "title": "Glossary",
       "url": "https://geometor.github.io/plato/glossary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Systematic lexicon of 34 foundational Platonic concepts governing geometric figure (schēma), quadratic powers (dynameis), discursive mathematical thought (dianoia), harmonic proportion (analogia), elementary triangles (stoicheia), and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -676,6 +832,7 @@
       "type": "project",
       "title": "Plato",
       "url": "https://geometor.github.io/plato/",
+      "kicker": "GEOMETOR • plato",
       "description": "Plato of Athens (c. 427–347 BCE) placed geometry at the threshold of philosophy—not as a craft of mere measurement, but as the dialectical discipline that trains the soul to move from visible figures to intelligible proportion, limit, and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -694,6 +851,7 @@
       "type": "log",
       "title": "Initial Codex & Symbolic Engine — Loci Mathematici et Geometrici (Burnet OCT & Jowett Edition)",
       "url": "https://geometor.github.io/plato/log/26.316-initial-codex.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Established geometor/plato (v0.1.0) as a synchronized four-track Book Codex (:layout: book) paired with a 100% exact SymPy & Rational Trigonometry modeling library (geometor.plato) covering the mathematical and geometric dialogues of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -709,6 +867,7 @@
       "type": "article",
       "title": "Log",
       "url": "https://geometor.github.io/plato/log/",
+      "kicker": "GEOMETOR • plato",
       "description": "Chronological philological, symbolic modeling, concordance, and compilation log for geometor.plato.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -720,10 +879,17 @@
       "type": "el",
       "title": "Definition of Figure — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/meno/75d-76a/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus III (Oxford, 1903) · tlg0059.tlg024",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Definition of Figure — Greek (Burnet OCT)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-75d-76a-el",
         "stephanus-el-meno-75d",
@@ -737,10 +903,17 @@
       "type": "section",
       "title": "Definition of Figure as the Limit of Solid",
       "url": "https://geometor.github.io/plato/meno/75d-76a/",
+      "kicker": "GEOMETOR • plato",
       "description": "English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1643 (Jowett 3rd ed., 1892)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Definition of Figure as the Limit of Solid",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-75d-76a",
         "meno-75d-76a-en",
@@ -755,10 +928,17 @@
       "type": "notes",
       "title": "Definition of Figure — Notes",
       "url": "https://geometor.github.io/plato/meno/75d-76a/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In Meno 75d–76a, Socrates introduces the canonical philosophical definition of figure (schēma): that in which a solid terminates (στερεοῦ πέρας). This passage provides the philosophical foundation for:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Definition of Figure — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-75d-76a-notes"
       ]
@@ -769,10 +949,17 @@
       "type": "summary",
       "title": "Definition of Figure — Summary",
       "url": "https://geometor.github.io/plato/meno/75d-76a/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Unit I gathers the three foundational mathematical episodes of Plato’s Meno—the earliest surviving Greek text to stage an explicit geometric diagram step by step:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Definition of Figure — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-75d-76a-summary"
       ]
@@ -783,11 +970,18 @@
       "type": "el",
       "title": "Slave-Boy Square Doubling — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/meno/82b-85b/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus III (Oxford, 1903) · tlg0059.tlg024",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/meno_diagonal_doubling.svg",
       "image_alt": "Socrates' Geometric Demonstration in Meno 82b–85b",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-82b-85b-el",
         "meno-el",
@@ -820,11 +1014,18 @@
       "type": "section",
       "title": "Slave-Boy Square Doubling & Anamnesis",
       "url": "https://geometor.github.io/plato/meno/82b-85b/",
+      "kicker": "GEOMETOR • plato",
       "description": "«ἔστιν γὰρ σχήματος τοῦτο ὃ μόνον τῶν ὄντων τυγχάνει χρώματι ἀεὶ ἑπόμενον…» “Every figure is that in which the solid terminates; which I may sum up by saying that figure is the limit of solid.” — Meno 76a4–7",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/meno_diagonal_doubling.svg",
       "image_alt": "Socrates' Geometric Demonstration in Meno 82b–85b",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-82b-85b",
         "meno-82b-85b-en",
@@ -859,11 +1060,18 @@
       "type": "notes",
       "title": "Slave-Boy Square Doubling — Notes",
       "url": "https://geometor.github.io/plato/meno/82b-85b/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In geometor.plato.constructions.construct_meno_diagonal_doubling (see /demos/index), Socrates’ sand diagram (82b–85b) is modeled with 100% exact rational coordinates over \\mathbb{Q} without introducing irrational square roots until linear…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/meno_diagonal_doubling.svg",
       "image_alt": "Meno: Definition of Figure, Doubling the Square & Geometric Hypothesis",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-82b-85b-notes",
         "meno-81e-85d-notes",
@@ -876,11 +1084,18 @@
       "type": "summary",
       "title": "Slave-Boy Square Doubling — Summary",
       "url": "https://geometor.github.io/plato/meno/82b-85b/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Unit I gathers the three foundational mathematical episodes of Plato’s Meno—the earliest surviving Greek text to stage an explicit geometric diagram step by step:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/meno_diagonal_doubling.svg",
       "image_alt": "Meno: Doubling the Square by the Diagonal",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-82b-85b-summary",
         "meno-81e-85d-summary",
@@ -893,10 +1108,17 @@
       "type": "el",
       "title": "Method of Hypothesis — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/meno/86e-87b/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus III (Oxford, 1903) · tlg0059.tlg024",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Method of Hypothesis — Greek (Burnet OCT)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-86e-87b-el",
         "stephanus-el-meno-86e",
@@ -910,10 +1132,17 @@
       "type": "section",
       "title": "The Method of Hypothesis & Application of Area",
       "url": "https://geometor.github.io/plato/meno/86e-87b/",
+      "kicker": "GEOMETOR • plato",
       "description": "English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #1643 (Jowett 3rd ed., 1892)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "The Method of Hypothesis & Application of Area",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-86e-87b",
         "meno-86e-87c",
@@ -929,10 +1158,17 @@
       "type": "notes",
       "title": "Method of Hypothesis — Notes",
       "url": "https://geometor.github.io/plato/meno/86e-87b/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Socrates’ Elliptic Application Hypothesis (86e–87b): As Sir Thomas Heath demonstrated (History of Greek Mathematics, Vol. I, pp. 298–303), Socrates’ famous geometric obscurity at 87a—inscribing a given area C as a triangle in a circle of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Method of Hypothesis — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-86e-87b-notes"
       ]
@@ -943,10 +1179,17 @@
       "type": "summary",
       "title": "Method of Hypothesis — Summary",
       "url": "https://geometor.github.io/plato/meno/86e-87b/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Unit I gathers the three foundational mathematical episodes of Plato’s Meno—the earliest surviving Greek text to stage an explicit geometric diagram step by step:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Method of Hypothesis — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "meno-86e-87b-summary"
       ]
@@ -958,7 +1201,7 @@
       "title": "Meno",
       "url": "https://geometor.github.io/plato/meno/",
       "subtitle": "Virtue, Anamnesis, Doubling the Square & Geometric Hypothesis",
-      "kicker": "Dialogue · Stephanus 75d–87b · 3 Passages · 4 Tracks",
+      "kicker": "GEOMETOR • plato",
       "hero_kicker": "Dialogue · Stephanus 75d–87b · 3 Passages · 4 Tracks",
       "description": "Socrates defines figure as the limit of solid (75d–76a), guides the slave boy to double a square by constructing a new square upon its diagonal (`82b. /home/runner/work/plato/plato/docsrc/meno/index.rst:17: (WARNING/2) Inline interpreted…",
       "description_source": "meta",
@@ -971,7 +1214,11 @@
         "year_sort": -385,
         "year_label": "ca. 385 BCE",
         "year_display": "ca. 385 BCE",
-        "edition_year": "1892"
+        "edition_year": "1892",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "meno",
@@ -985,12 +1232,17 @@
       "title": "Πλάτωνος Μένων",
       "url": "https://geometor.github.io/plato/meno/title-el.html",
       "subtitle": "Ἀρετή, Ἀνάμνησις καὶ Ἡ ἐξ Ὑποθέσεως Μέθοδος (ed. J. Burnet, OCT)",
+      "kicker": "GEOMETOR • plato",
       "description": "«φαίην ἂν ἔγωγε πᾶν σχῆμα τοῦτο εἶναι, εἰς ὃ τὸ στερεὸν περαίνει· ὅπερ ἂν συλλαβὼν εἴποιμι στερεοῦ πέρας σχῆμα εἶναι.» — Μένων 76a4–7",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Πλάτωνος Μένων",
       "facets": {
-        "author": "Πλάτων ὁ Ἀθηναῖος"
+        "author": "Πλάτων ὁ Ἀθηναῖος",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "meno-title-el"
@@ -1002,6 +1254,7 @@
       "type": "article",
       "title": "geometor.plato.__main__",
       "url": "https://geometor.github.io/plato/modules/api/geometor/plato/__main__/",
+      "kicker": "GEOMETOR • plato",
       "description": "Module entry point allowing python -m geometor.plato execution.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1013,6 +1266,7 @@
       "type": "article",
       "title": "geometor.plato.apparatus",
       "url": "https://geometor.github.io/plato/modules/api/geometor/plato/apparatus/",
+      "kicker": "GEOMETOR • plato",
       "description": "Scholarly apparatus registries (glossary, persons, bibliography) for geometor-plato.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1024,6 +1278,7 @@
       "type": "article",
       "title": "geometor.plato.cli",
       "url": "https://geometor.github.io/plato/modules/api/geometor/plato/cli/",
+      "kicker": "GEOMETOR • plato",
       "description": "Command-line interface (geometor-plato) for compiling the Codex and verifying models.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1035,6 +1290,7 @@
       "type": "article",
       "title": "geometor.plato.commentary",
       "url": "https://geometor.github.io/plato/modules/api/geometor/plato/commentary/",
+      "kicker": "GEOMETOR • plato",
       "description": "Scholarly summaries, mathematical reconstructions, and Greek philology notes for Units I–VI.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1046,6 +1302,7 @@
       "type": "article",
       "title": "geometor.plato.compile_codex",
       "url": "https://geometor.github.io/plato/modules/api/geometor/plato/compile_codex/",
+      "kicker": "GEOMETOR • plato",
       "description": "Deterministic 4-track Book Codex compiler for Mathematical & Geometric Dialogues.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1057,6 +1314,7 @@
       "type": "article",
       "title": "geometor.plato.concordance",
       "url": "https://geometor.github.io/plato/modules/api/geometor/plato/concordance/",
+      "kicker": "GEOMETOR • plato",
       "description": "Stephanus concordance and SHA-256 primary-source manifest for geometor-plato.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1068,6 +1326,7 @@
       "type": "article",
       "title": "geometor.plato.constructions",
       "url": "https://geometor.github.io/plato/modules/api/geometor/plato/constructions/",
+      "kicker": "GEOMETOR • plato",
       "description": "Exact symbolic constructions for Plato’s Mathematical & Geometric Dialogues.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1079,6 +1338,7 @@
       "type": "article",
       "title": "geometor.plato.harmonics",
       "url": "https://geometor.github.io/plato/modules/api/geometor/plato/harmonics/",
+      "kicker": "GEOMETOR • plato",
       "description": "Exact rational harmonics of the World-Soul in Plato’s Timaeus (35b–36b).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1090,6 +1350,7 @@
       "type": "article",
       "title": "geometor.plato.render",
       "url": "https://geometor.github.io/plato/modules/api/geometor/plato/render/",
+      "kicker": "GEOMETOR • plato",
       "description": "Interactive .euclid-graphic SVG renderer for Plato’s geometric constructions.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1101,6 +1362,7 @@
       "type": "article",
       "title": "geometor.plato.sphinx_ext",
       "url": "https://geometor.github.io/plato/modules/api/geometor/plato/sphinx_ext/",
+      "kicker": "GEOMETOR • plato",
       "description": "Sphinx extension registering the Burnet Greek (-el) companion track in publish.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1112,6 +1374,7 @@
       "type": "article",
       "title": "geometor.plato.units",
       "url": "https://geometor.github.io/plato/modules/api/geometor/plato/units/",
+      "kicker": "GEOMETOR • plato",
       "description": "Canonical unit and Stephanus passage definitions for Loci Mathematici et Geometrici.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1123,6 +1386,7 @@
       "type": "article",
       "title": "Modules",
       "url": "https://geometor.github.io/plato/modules/",
+      "kicker": "GEOMETOR • plato",
       "description": "GEOMETOR • plato — Exact Symbolic Models & 4-Track Stephanus Book Codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1134,6 +1398,7 @@
       "type": "person",
       "title": "Archytas of Tarentum",
       "url": "https://geometor.github.io/plato/people/archytas.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Pythagorean Geometer, Theorist of the Three Means & Friend of Plato",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1154,6 +1419,7 @@
       "type": "person",
       "title": "Aristotle of Stagira",
       "url": "https://geometor.github.io/plato/people/aristotle.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Student of Plato & Author of the Analytics, Physics, De Caelo & Metaphysics",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1176,6 +1442,7 @@
       "type": "person",
       "title": "The Athenian Stranger)",
       "url": "https://geometor.github.io/plato/people/athenian-stranger.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Philosophical Legislator of the Laws",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1193,6 +1460,7 @@
       "type": "person",
       "title": "John Burnet",
       "url": "https://geometor.github.io/plato/people/burnet.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Editor of the Oxford Classical Text Platonis Opera (1900–1907)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1213,6 +1481,7 @@
       "type": "person",
       "title": "Crantor of Soli",
       "url": "https://geometor.github.io/plato/people/crantor.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Old Academic First Exegete of Plato’s Timaeus",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1233,6 +1502,7 @@
       "type": "person",
       "title": "Euclid of Alexandria",
       "url": "https://geometor.github.io/plato/people/euclid.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Author of the Thirteen Books of Elements",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1255,6 +1525,7 @@
       "type": "person",
       "title": "Eudoxus of Cnidus",
       "url": "https://geometor.github.io/plato/people/eudoxus.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Academic Geometer of General Proportion & Method of Exhaustion",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1275,6 +1546,7 @@
       "type": "person",
       "title": "Glaucon of Athens",
       "url": "https://geometor.github.io/plato/people/glaucon.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Elder Brother of Plato & Interlocutor of Republic Books VI–VII",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1295,6 +1567,7 @@
       "type": "person",
       "title": "Sir Thomas Little Heath",
       "url": "https://geometor.github.io/plato/people/heath.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Historian of Greek Mathematics & Editor of Euclid’s Elements",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1315,6 +1588,7 @@
       "type": "person",
       "title": "Fr. Petrus H. J. Hoenen, S.J.",
       "url": "https://geometor.github.io/plato/people/hoenen.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Gregorian University Philosopher of Science & Author of De Noetica Geometriae (1952)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1337,6 +1611,7 @@
       "type": "section",
       "title": "People",
       "url": "https://geometor.github.io/plato/people/",
+      "kicker": "GEOMETOR • plato",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "People",
@@ -1350,6 +1625,7 @@
       "type": "person",
       "title": "Benjamin Jowett",
       "url": "https://geometor.github.io/plato/people/jowett.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Master of Balliol College, Oxford & Translator of The Dialogues of Plato",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1370,6 +1646,7 @@
       "type": "person",
       "title": "Meno of Pharsalus",
       "url": "https://geometor.github.io/plato/people/meno.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Thessalian Aristocrat & Interlocutor of the Meno",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1390,6 +1667,7 @@
       "type": "person",
       "title": "Fra Luca Pacioli",
       "url": "https://geometor.github.io/plato/people/pacioli.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Renaissance Mathematician & Author of De Divina Proportione (1509)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1412,6 +1690,7 @@
       "type": "person",
       "title": "Parmenides of Elea",
       "url": "https://geometor.github.io/plato/people/parmenides.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Founder of Eleatic Ontology & Speaker of the Eight Hypotheses",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1429,6 +1708,7 @@
       "type": "person",
       "title": "Plato of Athens",
       "url": "https://geometor.github.io/plato/people/plato.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Founder of the Academy & Architect of Mathematical Philosophy",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1451,6 +1731,7 @@
       "type": "person",
       "title": "Proclus Diadochus",
       "url": "https://geometor.github.io/plato/people/proclus.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Neoplatonic Diadochus & Commentator on Euclid I and Plato’s Timaeus",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1473,6 +1754,7 @@
       "type": "person",
       "title": "Protarchus of Athens",
       "url": "https://geometor.github.io/plato/people/protarchus.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Interlocutor of the Philebus",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1490,6 +1772,7 @@
       "type": "person",
       "title": "Pythagoras & the Italic Pythagoreans",
       "url": "https://geometor.github.io/plato/people/pythagoras.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Pioneers of Harmonic Ratios, Figurate Numbers & Application of Areas",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1507,6 +1790,7 @@
       "type": "person",
       "title": "Socrates of Athens",
       "url": "https://geometor.github.io/plato/people/socrates.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Dialectical Interlocutor in Meno, Theaetetus, Republic & Philebus",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1527,6 +1811,7 @@
       "type": "person",
       "title": "Theaetetus of Athens",
       "url": "https://geometor.github.io/plato/people/theaetetus.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Academic Geometer of Irrational Powers & the Five Regular Solids",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1547,6 +1832,7 @@
       "type": "person",
       "title": "Theodorus of Cyrene",
       "url": "https://geometor.github.io/plato/people/theodorus.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Pythagorean Geometer & Teacher of Plato and Theaetetus",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1567,6 +1853,7 @@
       "type": "person",
       "title": "St. Thomas Aquinas",
       "url": "https://geometor.github.io/plato/people/thomas-aquinas.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Scholastic Doctor of Mathematical Abstraction & Judgment",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1587,6 +1874,7 @@
       "type": "person",
       "title": "Timaeus of Locri)",
       "url": "https://geometor.github.io/plato/people/timaeus.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Italic Pythagorean Astronomer-Statesman & Speaker of the Timaeus",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1604,11 +1892,18 @@
       "type": "el",
       "title": "The Divided Line — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/republic/509d-511e/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus IV (Oxford, 1902/1905) · tlg0059.tlg030",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/republic_divided_line.svg",
       "image_alt": "Republic VI–VII: The Divided Line",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "republic-509d-511e-el",
         "republic-el",
@@ -1632,11 +1927,18 @@
       "type": "section",
       "title": "The Divided Line & Proportional Ascent",
       "url": "https://geometor.github.io/plato/republic/509d-511e/",
+      "kicker": "GEOMETOR • plato",
       "description": "«ὥσπερ τοίνυν γραμμὴν δίχα τετμημένην λαβὼν ἄνισα τμήματα, πάλιν τέμνε ἑκάτερον τὸ τμῆμα ἀνὰ τὸν αὐτὸν λόγον, τό τε τοῦ ὁρωμένου γένους καὶ τὸ τοῦ νοουμένου…» “Take then a line cut in two into unequal segments, and cut each segment again…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/republic_divided_line.svg",
       "image_alt": "Republic VI–VII: The Divided Line, Dianoia & the Quadrivium",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "republic-509d-511e",
         "republic-509d-511e-en",
@@ -1661,11 +1963,18 @@
       "type": "notes",
       "title": "The Divided Line — Notes",
       "url": "https://geometor.github.io/plato/republic/509d-511e/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In geometor.plato.constructions.construct_divided_line and verify_divided_line_identity (see /demos/index), Socrates’ double proportional section (509d6–8) is proved symbolically over an arbitrary ratio r > 0 and constructed by compass…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/republic_divided_line.svg",
       "image_alt": "Republic VI–VII: The Divided Line, Dianoia & the Quadrivium",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "republic-509d-511e-notes",
         "republic-notes"
@@ -1677,11 +1986,18 @@
       "type": "summary",
       "title": "The Divided Line — Summary",
       "url": "https://geometor.github.io/plato/republic/509d-511e/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Unit III unites the two monumental architects of Western mathematical epistemology—Book VI’s Divided Line (509d–511e) and Book VII’s Curriculum of the Five Mathematical Sciences & Dialectic (525a–534e):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/republic_divided_line.svg",
       "image_alt": "The Divided Line of Republic VI 509d–511e",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "republic-509d-511e-summary",
         "republic-summary"
@@ -1693,10 +2009,17 @@
       "type": "el",
       "title": "The Quadrivium — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/republic/522c-534e/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus IV (Oxford, 1902/1905) · tlg0059.tlg030",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "The Quadrivium — Greek (Burnet OCT)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "republic-525a-534e-el",
         "stephanus-el-republic-525a",
@@ -1757,10 +2080,17 @@
       "type": "section",
       "title": "The Quadrivium, Stereometry & Dialectic",
       "url": "https://geometor.github.io/plato/republic/522c-534e/",
+      "kicker": "GEOMETOR • plato",
       "description": "English Translation by Benjamin Jowett (3rd ed., 1892) · Project Gutenberg #55201 (Jowett 3rd ed., 1892, with Stephanus pagination)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "The Quadrivium, Stereometry & Dialectic",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "republic-525a-534e",
         "republic-522c-534e",
@@ -1823,10 +2153,17 @@
       "type": "notes",
       "title": "The Quadrivium & Dialectic — Notes",
       "url": "https://geometor.github.io/plato/republic/522c-534e/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "528b1–3 — μετὰ ἐπίπεδον… ἐν περιφορᾷ ὂν ἤδη στερεὸν λαβόντες, πρὶν αὐτὸ καθ’ αὑτὸ λαβεῖν: Socrates corrects his own initial sequence (plane geometry -> astronomy) because astronomy treats solid body already in revolution before…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "The Quadrivium & Dialectic — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "republic-525a-534e-notes",
         "republic-522c-534e-notes"
@@ -1838,10 +2175,17 @@
       "type": "summary",
       "title": "The Quadrivium & Dialectic — Summary",
       "url": "https://geometor.github.io/plato/republic/522c-534e/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Unit III unites the two monumental architects of Western mathematical epistemology—Book VI’s Divided Line (509d–511e) and Book VII’s Curriculum of the Five Mathematical Sciences & Dialectic (525a–534e):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "The Quadrivium & Dialectic — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "republic-525a-534e-summary",
         "republic-522c-534e-summary"
@@ -1853,6 +2197,7 @@
       "type": "article",
       "title": "The Nuptial Number — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/republic/546b-d/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": ":layout: book :type: el :title: The Nuptial Number — Greek (Burnet OCT) :canonical_id: Republic VIII, 546b–d :folio: Rep. 546b :tracks: English: index | Greek: greek | Summary: summary | Notes: notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1871,10 +2216,17 @@
       "type": "article",
       "title": "The Nuptial Number (Geometrical Number)",
       "url": "https://geometor.github.io/plato/republic/546b-d/",
+      "kicker": "GEOMETOR • plato",
       "description": ":order: 3 :layout: book :type: book :title: The Nuptial Number (Geometrical Number) :canonical_id: Republic VIII, 546b–d :folio: Rep. 546b :tracks: English: index | Greek: greek | Summary: summary | Notes: notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "The Nuptial Number (Geometrical Number)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "republic-546b-d",
         "republic-546b-d-en",
@@ -1890,10 +2242,17 @@
       "type": "article",
       "title": "The Nuptial Number — Critical Notes",
       "url": "https://geometor.github.io/plato/republic/546b-d/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": ":layout: book :type: notes :title: The Nuptial Number — Notes :canonical_id: Republic VIII, 546b–d :folio: Rep. 546b :tracks: English: index | Greek: greek | Summary: summary | Notes: notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "The Nuptial Number — Critical Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "republic-546b-d-notes"
       ]
@@ -1904,10 +2263,17 @@
       "type": "article",
       "title": "The Nuptial Number — Synopsis",
       "url": "https://geometor.github.io/plato/republic/546b-d/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": ":layout: book :type: summary :title: The Nuptial Number — Summary :canonical_id: Republic VIII, 546b–d :folio: Rep. 546b :tracks: English: index | Greek: greek | Summary: summary | Notes: notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "The Nuptial Number — Synopsis",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "republic-546b-d-summary"
       ]
@@ -1919,7 +2285,7 @@
       "title": "Republic",
       "url": "https://geometor.github.io/plato/republic/",
       "subtitle": "The Divided Line, the Quadrivium & the Nuptial Number",
-      "kicker": "Dialogue · Books VI–VIII · 3 Passages · 4 Tracks",
+      "kicker": "GEOMETOR • plato",
       "hero_kicker": "Dialogue · Books VI–VIII · 3 Passages · 4 Tracks",
       "description": "The proportional Divided Line bridges visible image and intelligible form (509d–511e), the Quadrivium.",
       "description_source": "meta",
@@ -1932,7 +2298,11 @@
         "year_sort": -375,
         "year_label": "ca. 375 BCE",
         "year_display": "ca. 375 BCE",
-        "edition_year": "1892"
+        "edition_year": "1892",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "republic",
@@ -1946,12 +2316,17 @@
       "title": "Πλάτωνος Πολιτεία",
       "url": "https://geometor.github.io/plato/republic/title-el.html",
       "subtitle": "Ἡ Τετμημένη Γραμμή, τὰ Μαθήματα καὶ ὁ Γεωμετρικὸς Ἀριθμός (ed. J. Burnet, OCT)",
+      "kicker": "GEOMETOR • plato",
       "description": "«ὥσπερ τοίνυν γραμμὴν δίχα τετμημένην λαβὼν ἄνισα τμήματα, πάλιν τέμνε ἑκάτερον τὸ τμῆμα ἀνὰ τὸν αὐτὸν λόγον, τό τε τοῦ ὁρωμένου γένους καὶ τὸ τοῦ νοουμένου…» — Πολιτεία VI, 509d6–8",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Πλάτωνος Πολιτεία",
       "facets": {
-        "author": "Πλάτων ὁ Ἀθηναῖος"
+        "author": "Πλάτων ὁ Ἀθηναῖος",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "republic-title-el"
@@ -1963,6 +2338,7 @@
       "type": "source_record",
       "title": "Platonis Opera (John Burnet OCT, 1900–1907 via Perseus)",
       "url": "https://geometor.github.io/plato/sources/burnet-oct-perseus.html",
+      "kicker": "GEOMETOR • plato",
       "description": "7 Burnet OCT TEI-XML files (tlg0059..burnet_oct.xml).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -1988,6 +2364,7 @@
       "type": "article",
       "title": "Sources",
       "url": "https://geometor.github.io/plato/sources/",
+      "kicker": "GEOMETOR • plato",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Sources",
@@ -2001,6 +2378,7 @@
       "type": "source_record",
       "title": "The Dialogues of Plato (trans. Benjamin Jowett, 3rd ed., 1892)",
       "url": "https://geometor.github.io/plato/sources/jowett-1892-gutenberg.html",
+      "kicker": "GEOMETOR • plato",
       "description": "7 Project Gutenberg Jowett 1892 English translations matching the Greek TEI witnesses.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
@@ -2026,11 +2404,18 @@
       "type": "el",
       "title": "Theodorus’s Irrationals — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/theaetetus/147d-148b/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus I (Oxford, 1900; 2nd ed. 1905) · tlg0059.tlg006",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/theodorus_spiral.svg",
       "image_alt": "Theodorus's Right-Triangle Radical Chain (Theaetetus 147d–148b)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "theaetetus-147d-148b-el",
         "theaetetus-147c-148b-el",
@@ -2048,11 +2433,18 @@
       "type": "section",
       "title": "Theodorus’s Irrationals & Classification of Powers",
       "url": "https://geometor.github.io/plato/theaetetus/147d-148b/",
+      "kicker": "GEOMETOR • plato",
       "description": "«ὅσαι μὲν γραμμαὶ τὸν ἰσόπλευρον καὶ ἐπίπεδον ἀριθμὸν τετραγωνίζουσι, μῆκος ὡρισάμεθα, ὅσαι δὲ τὸν ἑτερομήκη, δυνάμεις, ὡς μήκει μὲν οὐ συμμέτρους ἐκείναις, τοῖς δ’ ἐπιπέδοις ἃ δύνανται.» “All lines that form in square an equilateral…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/theodorus_spiral.svg",
       "image_alt": "Theodorus's Right-Triangle Radical Chain (Theaetetus 147d–148b)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "theaetetus-147d-148b",
         "theaetetus-147c-148b",
@@ -2071,11 +2463,18 @@
       "type": "notes",
       "title": "Theodorus’s Irrationals — Notes",
       "url": "https://geometor.github.io/plato/theaetetus/147d-148b/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In geometor.plato.constructions.construct_theodorus_spiral and classify_theaetetus_powers (see /demos/index), Theodorus’s lesson (147d) is modeled by iterating pure Euclidean perpendicular erection (I.11) and unit compass transfer (Post.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/theodorus_spiral.svg",
       "image_alt": "Theodorus's Right-Triangle Radical Chain (Theaetetus 147d–148b)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "theaetetus-147d-148b-notes",
         "theaetetus-147c-148b-notes",
@@ -2088,11 +2487,18 @@
       "type": "summary",
       "title": "Theodorus’s Irrationals — Summary",
       "url": "https://geometor.github.io/plato/theaetetus/147d-148b/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In Theaetetus 147c–148b, the young Athenian geometer Theaetetus offers Socrates the supreme model of universal scientific definition by recounting how he and young Socrates generalized a geometric lesson of Theodorus of Cyrene:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/theodorus_spiral.svg",
       "image_alt": "Theodorus's Right-Triangle Radical Chain",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "theaetetus-147d-148b-summary",
         "theaetetus-147c-148b-summary",
@@ -2106,7 +2512,7 @@
       "title": "Theaetetus",
       "url": "https://geometor.github.io/plato/theaetetus/",
       "subtitle": "Theodorus’s Irrationals, Incommensurable Dynameis & Definition of Knowledge",
-      "kicker": "Dialogue · Stephanus 147d–148b · 1 Passage · 4 Tracks",
+      "kicker": "GEOMETOR • plato",
       "hero_kicker": "Dialogue · Stephanus 147d–148b · 1 Passage · 4 Tracks",
       "description": "Theodorus of Cyrene constructs geometric lines whose squares span from 3 to 17 square feet, prompting young Theaetetus to classify rational lengths (mēkē) and incommensurable powers (dynameis).",
       "description_source": "meta",
@@ -2119,7 +2525,11 @@
         "year_sort": -369,
         "year_label": "ca. 369 BCE",
         "year_display": "ca. 369 BCE",
-        "edition_year": "1892"
+        "edition_year": "1892",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "theaetetus",
@@ -2133,12 +2543,17 @@
       "title": "Πλάτωνος Θεαίτητος",
       "url": "https://geometor.github.io/plato/theaetetus/title-el.html",
       "subtitle": "Αἱ Δυνάμεις καὶ ἡ Ἐπιστήμη (ed. J. Burnet, OCT)",
+      "kicker": "GEOMETOR • plato",
       "description": "«ὅσαι μὲν γραμμαὶ τὸν ἰσόπλευρον καὶ ἐπίπεδον ἀριθμὸν τετραγωνίζουσι, μῆκος ὡρισάμεθα, ὅσαι δὲ τὸν ἑτερομήκη, δυνάμεις…» — Θεαίτητος 148a9–b2",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Πλάτωνος Θεαίτητος",
       "facets": {
-        "author": "Πλάτων ὁ Ἀθηναῖος"
+        "author": "Πλάτων ὁ Ἀθηναῖος",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "theaetetus-title-el"
@@ -2150,11 +2565,18 @@
       "type": "el",
       "title": "World-Soul & Means — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/timaeus/31b-36d/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus IV (Oxford, 1902/1905) · tlg0059.tlg031",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/timaeus_world_soul.svg",
       "image_alt": "The Three Platonic Means & Circles of the World-Soul",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "timaeus-31b-36d-el",
         "timaeus-world-soul-el",
@@ -2186,11 +2608,18 @@
       "type": "section",
       "title": "Proportional Bond & Harmonic Scale of the World-Soul",
       "url": "https://geometor.github.io/plato/timaeus/31b-36d/",
+      "kicker": "GEOMETOR • plato",
       "description": "«δεσμῶν δὲ κάλλιστος ὃς ἂν αὑτὸν καὶ τὰ συνδούμενα ὅτι μάλιστα ἓν ποιῇ, τοῦτο δὲ πέφυκεν ἀναλογία κάλλιστα ἀποτελεῖν.» “And the fairest of bonds is that which makes itself and the things bound together one to the utmost degree; and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/timaeus_world_soul.svg",
       "image_alt": "The Three Platonic Means & Circles of the World-Soul (Timaeus 31c–36d)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "timaeus-31b-36d",
         "timaeus-31b-36d-en",
@@ -2224,11 +2653,18 @@
       "type": "notes",
       "title": "World-Soul & Means — Notes",
       "url": "https://geometor.github.io/plato/timaeus/31b-36d/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In geometor.plato.harmonics and construct_timaeus_proportion_circles (see /demos/index), both proportions of Timaeus 31b–36d are verified in 100% exact rational and quadratic arithmetic:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/timaeus_world_soul.svg",
       "image_alt": "Timaeus: Geometric Proportion & Harmonic Division of the World-Soul",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "timaeus-31b-36d-notes",
         "timaeus-world-soul-notes"
@@ -2240,11 +2676,18 @@
       "type": "summary",
       "title": "World-Soul & Means — Summary",
       "url": "https://geometor.github.io/plato/timaeus/31b-36d/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In Timaeus 31b–36d, Timaeus of Locri presents the grandest proportional and harmonic synthesis of antiquity, constructing both the four-element body of the cosmos and the musical fabric of the World-Soul from exact rational and quadratic…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/timaeus_world_soul.svg",
       "image_alt": "The Three Platonic Means & Circles of the World-Soul",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "timaeus-31b-36d-summary",
         "timaeus-world-soul-summary"
@@ -2256,11 +2699,18 @@
       "type": "el",
       "title": "Elementary Triangles — Greek (Burnet OCT)",
       "url": "https://geometor.github.io/plato/timaeus/53c-56c/greek.html",
+      "kicker": "GEOMETOR • plato",
       "description": "Platonis Opera, Tomus IV (Oxford, 1902/1905) · tlg0059.tlg031",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/timaeus_triangles.svg",
       "image_alt": "Cosmic Equilateral Face Assembly (Timaeus 54d–55a)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "timaeus-53c-56c-el",
         "timaeus-polyhedra-el",
@@ -2288,11 +2738,18 @@
       "type": "section",
       "title": "Elementary Triangles & Cosmic Polyhedra",
       "url": "https://geometor.github.io/plato/timaeus/53c-56c/",
+      "kicker": "GEOMETOR • plato",
       "description": "«τὰ δὲ τρίγωνα πάντα ἐκ δυοῖν ἄρχεται τριγώνοιν, μίαν μὲν ὀρθὴν ἔχοντος ἑκατέρου γωνίαν, τὰς δὲ ὀξείας· ὧν τὸ μὲν ἕτερον ἑκατέρωθεν ἔχει μέρος γωνίας ὀρθῆς πλευραῖς ἴσαις διῃρημένης, τὸ δ’ ἕτερον ἀνίσους ἄνισα μέρη νενεμημένης.» “All…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/timaeus_triangles.svg",
       "image_alt": "Cosmic Equilateral Face Assembly (Timaeus 54d–55a)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "timaeus-53c-56c",
         "timaeus-53c-56c-en",
@@ -2322,11 +2779,18 @@
       "type": "notes",
       "title": "Elementary Triangles — Notes",
       "url": "https://geometor.github.io/plato/timaeus/53c-56c/notes.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In geometor.plato.constructions.construct_timaeus_triangles and construct_timaeus_cube_face (see /demos/index), Plato’s two elementary right triangles (53c–55c) are constructed purely by compass and straightedge and audited via Rational…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/timaeus_triangles.svg",
       "image_alt": "Timaeus: Elementary Right Triangles & Construction of the Cosmic Polyhedra",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "timaeus-53c-56c-notes",
         "timaeus-polyhedra-notes"
@@ -2338,11 +2802,18 @@
       "type": "summary",
       "title": "Elementary Triangles — Summary",
       "url": "https://geometor.github.io/plato/timaeus/53c-56c/summary.html",
+      "kicker": "GEOMETOR • plato",
       "description": "In Timaeus 53c–56c, Plato executes the boldest geometrical reduction in ancient natural philosophy: fire, air, water, and earth are not ultimate stoicheia (‘not even syllables’, 48b), because all three-dimensional bodies are bounded by…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/timaeus_triangles.svg",
       "image_alt": "Cosmic Equilateral Face Assembly (Timaeus 54d–55a)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "timaeus-53c-56c-summary",
         "timaeus-polyhedra-summary"
@@ -2355,7 +2826,7 @@
       "title": "Timaeus",
       "url": "https://geometor.github.io/plato/timaeus/",
       "subtitle": "The Proportional Bond of the World-Soul & the Elementary Cosmic Polyhedra",
-      "kicker": "Dialogue · Stephanus 31b–56c · 2 Passages · 4 Tracks",
+      "kicker": "GEOMETOR • plato",
       "hero_kicker": "Dialogue · Stephanus 31b–56c · 2 Passages · 4 Tracks",
       "description": "Timaeus of Locri weaves the World-Soul from geometric, harmonic, and arithmetic means into a 34-pitch diatonic scale (`31b. /home/runner/work/plato/plato/docsrc/timaeus/index.rst:17: (WARNING/2) Inline interpreted text or phrase reference…",
       "description_source": "meta",
@@ -2368,7 +2839,11 @@
         "year_sort": -360,
         "year_label": "ca. 360 BCE",
         "year_display": "ca. 360 BCE",
-        "edition_year": "1892"
+        "edition_year": "1892",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "timaeus",
@@ -2382,12 +2857,17 @@
       "title": "Πλάτωνος Τίμαιος",
       "url": "https://geometor.github.io/plato/timaeus/title-el.html",
       "subtitle": "Ἡ Ψυχὴ τοῦ Κόσμου καὶ τὰ Πέντε Σχήματα (ed. J. Burnet, OCT)",
+      "kicker": "GEOMETOR • plato",
       "description": "«δεσμῶν δὲ κάλλιστος ὃς ἂν αὑτὸν καὶ τὰ συνδούμενα ὅτι μάλιστα ἓν ποιῇ, τοῦτο δὲ πέφυκεν ἀναλογία κάλλιστα ἀποτελεῖν.» — Τίμαιος 31c2–4",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Πλάτωνος Τίμαιος",
       "facets": {
-        "author": "Πλάτων ὁ Ἀθηναῖος"
+        "author": "Πλάτων ὁ Ἀθηναῖος",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "timaeus-title-el"
@@ -2399,6 +2879,7 @@
       "type": "section",
       "title": "Usage",
       "url": "https://geometor.github.io/plato/usage/",
+      "kicker": "GEOMETOR • plato",
       "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
