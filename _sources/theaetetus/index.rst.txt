@@ -13,6 +13,9 @@
 :book_theme: classical-serif
 :tracks: English: index | Greek: title-el
 :excerpt: Theodorus of Cyrene constructs the spiral of square roots from 3 to 17 square feet, leading Theaetetus and the younger Socrates to generalize the classification of lengths (mēkē) vs. powers (dynameis) (147d–148b).
+:kicker: Dialogue · Stephanus 147d–148b · 1 Passage · 4 Tracks
+:description: Theodorus of Cyrene constructs geometric lines whose squares span from 3 to 17 square feet, prompting young Theaetetus to classify rational lengths (mēkē) and incommensurable powers (dynameis).
+:card_image: _static/figures/theodorus_spiral.svg
 
 .. _theaetetus:
 .. _theaetetus-index:
