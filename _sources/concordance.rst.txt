@@ -215,3 +215,53 @@ Six peripheral citations in Heath's philological notes and Hoenen's civic-number
      - ``euclid``, ``elements``
      - ``Sophist 235d–236c``
      - Heath on Perspective Optics (scenographia): true symmetry (eikastike) vs. foreshortened optical appearance (phantastike); analyzed in Unit VI Notes. (:doc:`/foundations/philebus-51b-52c/notes`)
+
+Subsequent Scholarship & Mathematical Lineage
+---------------------------------------------
+
+Later studies, commentaries, and mathematical developments written after the original author's lifetime—housed here in the Concordance rather than the primary :doc:`Bibliography <bibliography/index>`:
+
+.. _cite-euclid-elements:
+
+* **Euclid of Alexandria — Στοιχεῖα — The Thirteen Books of Euclid's Elements (ed. Heiberg 1883–1888; trans. Heath 1926)** (ca. 300 BCE)
+  Euclid of Alexandria — Στοιχεῖα — The Thirteen Books of Euclid's Elements (ed. Heiberg 1883–1888; trans. Heath 1926) - Citation Key: euclid:elements | Locus: Books I–XIII - Significance: Deductive culmination of…
+
+.. _cite-euclid-i-def-13:
+
+* **Euclid — Elements, Book I, Definitions 13–14 & Book XI, Definition 2 (Boundary, Figure & Solid)** (ca. 300 BCE)
+  Euclid — Elements, Book I, Definitions 13–14 & Book XI, Definition 2 (Boundary, Figure & Solid) - Citation Key: euclid:I.def.13 | Locus: I, Defs. 13–14; XI, Def. 2 - Significance: Formalizes Socrates' definition…
+
+.. _cite-euclid-i-47:
+
+* **Euclid — Elements, Book I, Proposition 47 (Pythagorean Theorem)** (ca. 300 BCE)
+  Euclid — Elements, Book I, Proposition 47 (Pythagorean Theorem) - Citation Key: euclid:I.47 | Locus: I.47 - Significance: General theorem generalizing Socrates' isosceles case Q = 4 + 4 = 8 and iterating…
+
+.. _cite-euclid-ii-11:
+
+* **Euclid — Elements, Book II, Proposition 11 & Book VI, Proposition 30 (Extreme and Mean Ratio)** (ca. 300 BCE)
+  Euclid — Elements, Book II, Proposition 11 & Book VI, Proposition 30 (Extreme and Mean Ratio) - Citation Key: euclid:II.11 | Locus: II.11, VI.30 - Significance: Canonical Academic 'section' (ἡ τομή) realizing…
+
+.. _cite-euclid-ii-14:
+
+* **Euclid — Elements, Book II, Proposition 14 & Book VI, Proposition 13 (Quadrature & Mean Proportional)** (ca. 300 BCE)
+  Euclid — Elements, Book II, Proposition 14 & Book VI, Proposition 13 (Quadrature & Mean Proportional) - Citation Key: euclid:II.14 | Locus: II.14, VI.13 - Significance: Semicircle ordinate construction of…
+
+.. _cite-euclid-vi-28:
+
+* **Euclid — Elements, Book VI, Propositions 27–28 (Elliptic Application of Areas & Diorismos)** (ca. 300 BCE)
+  Euclid — Elements, Book VI, Propositions 27–28 (Elliptic Application of Areas & Diorismos) - Citation Key: euclid:VI.28 | Locus: VI.27–28 - Significance: Exact Euclidean counterpart to Socrates' hypothesis of…
+
+.. _cite-heath-euclid-1926:
+
+* **Heath, Sir Thomas Little — The Thirteen Books of Euclid's Elements, 2nd ed., 3 vols. (Cambridge University Press, 1926)** (ca. 300 BCE)
+  Heath, Sir Thomas Little — The Thirteen Books of Euclid's Elements, 2nd ed., 3 vols. (Cambridge University Press, 1926) - Citation Key: heath:euclid:1926 | Locus: Vols. I–III - Significance: Exhaustive…
+
+.. _cite-hoenen-noetica-1952:
+
+* **Hoenen, Petrus H. J., S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis (Rome: Analecta Gregoriana 63, 1954)** (1952)
+  Hoenen, Petrus H. J., S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis (Rome: Analecta Gregoriana 63, 1954) - Citation Key: hoenen:noetica:1952 | Locus: Caps. I, IV, VII - Significance…
+
+.. _cite-knorr-evolution-1975:
+
+* **Knorr, Wilbur Richard — The Evolution of the Euclidean Elements: A Study of the Theory of Incommensurable Magnitudes and Its** (1975)
+  Knorr, Wilbur Richard — The Evolution of the Euclidean Elements: A Study of the Theory of Incommensurable Magnitudes and Its Significance for Early Greek Geometry (Dordrecht: Reidel, 1975) - Citation Key…

@@ -55,7 +55,7 @@ Dialogues on Measure & Proportion
 
 .. rubric:: Scholarly Apparatus
 
-:doc:`Master Stephanus Concordance </concordance>` · :doc:`Index of Persons </people/index>` · :doc:`Platonic Glossary </glossary>` · :doc:`Bibliography </bibliography>`
+:doc:`Master Stephanus Concordance </concordance>` · :doc:`Index of Persons </people/index>` · :doc:`Platonic Glossary </glossary>` · :doc:`Bibliography </bibliography/index>`
 
 .. toctree::
    :maxdepth: 1
