@@ -6,6 +6,8 @@
 :folio: Theaet. 147c
 :folios: Theaet. 147c, Theaet. 147d, Theaet. 147e, Theaet. 148a, Theaet. 148b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Recounts Theodorus's demonstrations of irrational square roots up to seventeen square feet and Theaetetus's universal classification into rational lengths (meke) and quadratic powers (dynameis).
+:card_image: _static/figures/theodorus_spiral.svg
 
 .. _theaetetus-147d-148b:
 .. _theaetetus-147c-148b:

@@ -6,6 +6,8 @@
 :folio: Meno 87b
 :folios: Meno 87b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Introduces the geometric method of hypothesis via the problem of inscribing a given triangular area inside a circle, anticipating elliptic application of areas.
+:card_image: _static/figures/meno_diagonal_doubling.svg
 
 .. _meno-86e-87b:
 .. _meno-86e-87c:

@@ -6,6 +6,8 @@
 :folio: Meno 81e
 :folios: Meno 81e, Meno 82a, Meno 82b, Meno 82c, Meno 82d, Meno 82e, Meno 83a, Meno 83b, Meno 83c, Meno 83d, Meno 83e, Meno 84a, Meno 84b, Meno 84c, Meno 84d, Meno 84e, Meno 85a, Meno 85b, Meno 85c, Meno 85d
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Stages the earliest surviving step-by-step geometric diagram in Greek prose: doubling a four-foot square on its diagonal to demonstrate mathematical recollection (anamnesis).
+:card_image: _static/figures/meno_diagonal_doubling.svg
 
 .. _meno-82b-85b:
 .. _meno-82b-85b-en:

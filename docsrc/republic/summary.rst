@@ -3,7 +3,7 @@
 :title: Republic — Summary
 :tracks: English: index | Greek: title-el | Summary: summary
 
-.. _republic-summary:
+.. _republic-book-summary:
 
 ===================
 Republic — Synopsis

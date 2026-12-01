@@ -13,7 +13,7 @@ Fra Luca Pacioli
 
 **Renaissance Mathematician & Author of De Divina Proportione (1509)**
 
-Celebrated Timaeus 53c–56c across nine chapters of De Divina Proportione, pairing Leonardo da Vinci's skeletal polyhedral plates with Euclid Book XIII and the golden ratio.
+Celebrated Timaeus 53c–56c across nine chapters of De Divina Proportione, pairing Leonardo da Vinci's skeletal polyhedral plates with :ref:`Euclid Book XIII <euclid:book-xiii>` and the golden ratio.
 
 * **GEOMETOR Website**: `Fra Luca Pacioli <https://geometor.github.io/pacioli/>`_
 * **GitHub Repository**: `https://github.com/geometor/pacioli <https://github.com/geometor/pacioli>`_

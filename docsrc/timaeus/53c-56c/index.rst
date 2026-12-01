@@ -6,6 +6,8 @@
 :folio: Tim. 53e
 :folios: Tim. 53e, Tim. 55e, Tim. 56c
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Reduces the four physical elements to regular polyhedra constructed from two elementary right triangles—the half-square (1:1:sqrt(2)) and half-equilateral scalene (1:sqrt(3):2).
+:card_image: _static/figures/timaeus_triangles.svg
 
 .. _timaeus-53c-56c:
 .. _timaeus-53c-56c-en:

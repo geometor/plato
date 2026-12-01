@@ -6,6 +6,8 @@
 :folio: Parm. 138a
 :folios: Parm. 138a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Formulates Plato's celebrated optical definition of the straight line as that whose middle screens both extremities alongside the equidistant definition of the circle.
+:card_image: _static/figures/foundations_peras_compass.svg
 
 .. _parmenides-137d-138a:
 .. _parmenides-137d-138a-en:
