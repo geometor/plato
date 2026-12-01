@@ -6,6 +6,8 @@
 :folio: Tim. 31c
 :folios: Tim. 31c, Tim. 33a, Tim. 34a, Tim. 35a, Tim. 36d
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Binds the four cosmic elements by two geometric mean proportionals between cubes and divides the World-Soul into the 34-pitch Pythagorean diatonic scale via arithmetic and harmonic means.
+:card_image: _static/figures/timaeus_world_soul.svg
 
 .. _timaeus-31b-36d:
 .. _timaeus-31b-36d-en:

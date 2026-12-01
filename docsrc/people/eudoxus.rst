@@ -11,4 +11,4 @@ Eudoxus of Cnidus
 
 **Academic Geometer of General Proportion & Method of Exhaustion**
 
-Answered Plato's challenges with the general theory of proportion valid for commensurable and incommensurable magnitudes alike (Euclid Book V) and rigorous stereometric volume theorems (Euclid Book XII).
+Answered Plato's challenges with the general theory of proportion valid for commensurable and incommensurable magnitudes alike (:ref:`Euclid Book V <euclid:book-v>`) and rigorous stereometric volume theorems (:ref:`Euclid Book XII <euclid:book-xii>`).

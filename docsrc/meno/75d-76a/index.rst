@@ -6,6 +6,8 @@
 :folio: Meno 75e
 :folios: Meno 75e, Meno 76a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Models dialectical definition by defining geometric figure (schema) strictly from admitted geometric terms as the limit of a solid (stereou peras).
+:card_image: _static/figures/meno_diagonal_doubling.svg
 
 .. _meno-75d-76a:
 

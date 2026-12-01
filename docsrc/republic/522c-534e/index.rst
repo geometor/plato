@@ -6,6 +6,8 @@
 :folio: Rep. 525a
 :folios: Rep. 525a, Rep. 525b, Rep. 525c, Rep. 525d, Rep. 525e, Rep. 526a, Rep. 526b, Rep. 526c, Rep. 526d, Rep. 526e, Rep. 527a, Rep. 527b, Rep. 527c, Rep. 527d, Rep. 528a, Rep. 528b, Rep. 528c, Rep. 528d, Rep. 528e, Rep. 529a, Rep. 529c, Rep. 529d, Rep. 530a, Rep. 530b, Rep. 530c, Rep. 530d, Rep. 530e, Rep. 531a, Rep. 531b, Rep. 531c, Rep. 531d, Rep. 531e, Rep. 532b, Rep. 532d, Rep. 532e, Rep. 533a, Rep. 533c, Rep. 533e, Rep. 534a, Rep. 534b, Rep. 534d, Rep. 534e
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Establishes the fivefold mathematical curriculum—arithmetic, plane geometry, stereometry, astronomy, and harmonics—as the propaedeutic ascent preparing the soul for dialectic.
+:card_image: _static/figures/republic_divided_line.svg
 
 .. _republic-525a-534e:
 .. _republic-522c-534e:

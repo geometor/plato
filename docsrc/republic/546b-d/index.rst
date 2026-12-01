@@ -6,6 +6,8 @@
 :folio: Rep. 546d
 :folios: Rep. 546d
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Presents the enigmatic Nuptial Number combining 3-4-5 Pythagorean right-triangle harmonics, cubic sums, and rational versus irrational diameters governing civic cycles.
+:card_image: _static/figures/republic_divided_line.svg
 
 .. _republic-546b-d:
 .. _republic-546b-d-en:

@@ -6,6 +6,8 @@
 :folio: Parm. 145b
 :folios: Parm. 145b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Deduces in the Second Hypothesis that any bounded whole possessing extremes and a middle equally distant from them must partake of geometric figure—round, straight, or mixed.
+:card_image: _static/figures/foundations_peras_compass.svg
 
 .. _parmenides-145a-b:
 .. _parmenides-145a-b-en:

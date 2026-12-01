@@ -45,7 +45,7 @@ II. Literal Greek Mathematical Philology (*Contra Paraphrasim*)
 III. Reception in Euclid Books VII, X & Sister Repositories
 -----------------------------------------------------------
 
-All five sister-corpus citations (`plato:theaetetus`, `147.d`, `147D`, `147.d.sqq`, `147-e-148-b` in ``geometor/euclid`` and ``geometor/elements``) converge on **Elements X.9** (attributed explicitly to :person:`Theaetetus <theaetetus>` by an ancient scholium going back to Pappus): *Squares on straight lines commensurable in length have to one another the ratio which a square number has to a square number; and squares which do not have the ratio of square to square have sides incommensurable in length.*
+All five sister-corpus citations (`plato:theaetetus`, `147.d`, `147D`, `147.d.sqq`, `147-e-148-b` in ``geometor/euclid`` and ``geometor/elements``) converge on :ref:`Elements X.9 <euclid:x.9>` (attributed explicitly to :person:`Theaetetus <theaetetus>` by an ancient scholium going back to Pappus): *Squares on straight lines commensurable in length have to one another the ratio which a square number has to a square number; and squares which do not have the ratio of square to square have sides incommensurable in length.*
 
 IV. Executable Symbolic Verification
 ------------------------------------

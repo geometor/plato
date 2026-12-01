@@ -11,4 +11,4 @@ Theaetetus of Athens
 
 **Academic Geometer of Irrational Powers & the Five Regular Solids**
 
-Generalized Theodorus's surds into the universal classification of lengths (mēkē) and powers (dynameis), founded the theory of medial/binomial/apotome irrationals (Euclid Book X), and first constructed all five regular polyhedra (Euclid Book XIII).
+Generalized Theodorus's surds into the universal classification of lengths (mēkē) and powers (dynameis), founded the theory of medial/binomial/apotome irrationals (:ref:`Euclid Book X <euclid:book-x>`), and first constructed all five regular polyhedra (:ref:`Euclid Book XIII <euclid:book-xiii>`).

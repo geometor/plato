@@ -3,7 +3,7 @@
 :title: Theaetetus — Summary
 :tracks: English: index | Greek: title-el | Summary: summary
 
-.. _theaetetus-summary:
+.. _theaetetus-book-summary:
 
 =====================
 Theaetetus — Synopsis

@@ -6,6 +6,8 @@
 :folio: Phil. 16c
 :folios: Phil. 16c, Phil. 16e, Phil. 17a, Phil. 17b, Phil. 17c, Phil. 17e, Phil. 18a, Phil. 18b, Phil. 18d, Phil. 18e, Phil. 19a, Phil. 19b, Phil. 19e, Phil. 20a, Phil. 20b, Phil. 20c, Phil. 20d, Phil. 20e, Phil. 21a, Phil. 21b, Phil. 21d, Phil. 21e, Phil. 22a, Phil. 22b, Phil. 22c, Phil. 22e, Phil. 23a, Phil. 23b, Phil. 23c, Phil. 23d, Phil. 23e, Phil. 24a, Phil. 24b, Phil. 24d, Phil. 24e, Phil. 25a, Phil. 25b, Phil. 25c, Phil. 25d, Phil. 25e, Phil. 26a, Phil. 26b, Phil. 26c, Phil. 26d
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Establishes Limit (peras)—the genus of equal, double, and exact ratios—and the Unlimited (apeiron) as the supreme ontological principles imposing symmetry upon indeterminate continua.
+:card_image: _static/figures/foundations_peras_compass.svg
 
 .. _philebus-16c-26d:
 .. _philebus-16c-26d-en:
