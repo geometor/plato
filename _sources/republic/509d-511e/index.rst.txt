@@ -6,6 +6,8 @@
 :folio: Rep. 509d
 :folios: Rep. 509d, Rep. 510a, Rep. 510b, Rep. 510d, Rep. 510e, Rep. 511a, Rep. 511b, Rep. 511c, Rep. 511d, Rep. 511e
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Divides the ontological and cognitive hierarchy into four proportional segments, distinguishing mathematical understanding (dianoia)—reasoning from hypotheses via diagrams—from pure dialectic (noesis).
+:card_image: _static/figures/republic_divided_line.svg
 
 .. _republic-509d-511e:
 .. _republic-509d-511e-en:

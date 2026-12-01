@@ -236,7 +236,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/plato/changelog.html",
       "kicker": "GEOMETOR • plato",
-      "description": "Enforced Wave 2 track purity across all 14 primary passages: stripped repeated Benjamin Jowett translation headers, Burnet bibliographic banners, and inline Greek .. epigraph:: boxes from primary reading tracks, relocating full edition…",
+      "description": "changed: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text :excerpt: descriptions and representative…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "changelog"
@@ -594,8 +594,8 @@
       "title": "Dimensional Incommensurability (Lines, Planes & Solids)",
       "url": "https://geometor.github.io/plato/foundations/laws-817e-820d/",
       "kicker": "GEOMETOR • plato",
-      "description": "ATHENIAN: There still remain three studies suitable for freemen. Arithmetic is one of them; the measurement of length, surface, and depth is the second; and the third has to do with the revolutions of the stars in relation to one another.…",
-      "description_source": "fallback",
+      "description": "Prescribes arithmetic, geometry, and astronomy as civic education and exposes the philosophical scandal of confusing commensurable lengths, surfaces, and solids with incommensurable magnitudes.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/foundations_peras_compass.svg",
       "image_alt": "Compass (Tornos), Optical Straight Ray (Kanon) & Three-Dimensional Incommensurability",
@@ -703,9 +703,10 @@
       "title": "Round Equidistance & Optical Straightness",
       "url": "https://geometor.github.io/plato/foundations/parmenides-137d-138a/",
       "kicker": "GEOMETOR • plato",
-      "description": "But if it has no parts, it will have neither beginning, middle, nor end; for these would of course be parts of it.",
-      "description_source": "fallback",
+      "description": "Formulates Plato’s celebrated optical definition of the straight line as that whose middle screens both extremities alongside the equidistant definition of the circle.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/foundations_peras_compass.svg",
       "image_alt": "Round Equidistance & Optical Straightness",
       "facets": {
         "languages": [
@@ -793,9 +794,10 @@
       "title": "Beginning, Middle, Extremes & Figure",
       "url": "https://geometor.github.io/plato/foundations/parmenides-145a-b/",
       "kicker": "GEOMETOR • plato",
-      "description": "Further, inasmuch as the parts are parts of a whole, the one, as a whole, will be limited; for are not the parts contained by the whole?",
-      "description_source": "fallback",
+      "description": "Deduces in the Second Hypothesis that any bounded whole possessing extremes and a middle equally distant from them must partake of geometric figure—round, straight, or mixed.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/foundations_peras_compass.svg",
       "image_alt": "Beginning, Middle, Extremes & Figure",
       "facets": {
         "languages": [
@@ -932,9 +934,10 @@
       "title": "Limit (Peras), Unlimited (Apeiron) & Measure",
       "url": "https://geometor.github.io/plato/foundations/philebus-16c-26d/",
       "kicker": "GEOMETOR • plato",
-      "description": "SOCRATES: The reverse of unimportant, my boys, as Philebus calls you, and there neither is nor ever will be a better than my own favourite way, which has nevertheless already often deserted me and left me helpless in the hour of need.",
-      "description_source": "fallback",
+      "description": "Establishes Limit (peras)—the genus of equal, double, and exact ratios—and the Unlimited (apeiron) as the supreme ontological principles imposing symmetry upon indeterminate continua.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/foundations_peras_compass.svg",
       "image_alt": "Limit (Peras), Unlimited (Apeiron) & Measure",
       "facets": {
         "languages": [
@@ -1076,9 +1079,10 @@
       "title": "Pure Geometric Beauty by Compass & Rule",
       "url": "https://geometor.github.io/plato/foundations/philebus-51b-52c/",
       "kicker": "GEOMETOR • plato",
-      "description": "SOCRATES: True pleasures are those which are given by beauty of colour and form, and most of those which arise from smells; those of sound, again, and in general those of which the want is painless and unconscious, and of which the…",
-      "description_source": "fallback",
+      "description": "Defines pure, non-relative geometric beauty in planes and solids constructed with compass, lathe, and straightedge, whose measure is intrinsic rather than comparative.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/foundations_peras_compass.svg",
       "image_alt": "Pure Geometric Beauty by Compass & Rule",
       "facets": {
         "languages": [
@@ -1324,9 +1328,10 @@
       "title": "Definition of Figure as the Limit of Solid",
       "url": "https://geometor.github.io/plato/meno/75d-76a/",
       "kicker": "GEOMETOR • plato",
-      "description": "MENO: But if a person were to say that he does not know what colour is, any more than what figure is–what sort of answer would you have given him?",
-      "description_source": "fallback",
+      "description": "Models dialectical definition by defining geometric figure (schema) strictly from admitted geometric terms as the limit of a solid (stereou peras).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/meno_diagonal_doubling.svg",
       "image_alt": "Definition of Figure as the Limit of Solid",
       "facets": {
         "languages": [
@@ -1435,8 +1440,8 @@
       "title": "Slave-Boy Square Doubling & Anamnesis",
       "url": "https://geometor.github.io/plato/meno/82b-85b/",
       "kicker": "GEOMETOR • plato",
-      "description": "And therefore we ought not to listen to this sophistical argument about the impossibility of enquiry: for it will make us idle; and is sweet only to the sluggard; but the other saying will make us active and inquisitive. In that…",
-      "description_source": "fallback",
+      "description": "Stages the earliest surviving step-by-step geometric diagram in Greek prose: doubling a four-foot square on its diagonal to demonstrate mathematical recollection (anamnesis).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/meno_diagonal_doubling.svg",
       "image_alt": "Socrates' Geometric Demonstration in Meno 82b–85b",
@@ -1553,9 +1558,10 @@
       "title": "The Method of Hypothesis & Application of Area",
       "url": "https://geometor.github.io/plato/meno/86e-87b/",
       "kicker": "GEOMETOR • plato",
-      "description": "SOCRATES: Had I the command of you as well as of myself, Meno, I would not have enquired whether virtue is given by instruction or not, until we had first ascertained ‘what it is.’ But as you think only of controlling me who am your…",
-      "description_source": "fallback",
+      "description": "Introduces the geometric method of hypothesis via the problem of inscribing a given triangular area inside a circle, anticipating elliptic application of areas.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/meno_diagonal_doubling.svg",
       "image_alt": "The Method of Hypothesis & Application of Area",
       "facets": {
         "languages": [
@@ -2369,8 +2375,8 @@
       "title": "The Divided Line & Proportional Ascent",
       "url": "https://geometor.github.io/plato/republic/509d-511e/",
       "kicker": "GEOMETOR • plato",
-      "description": "You have to imagine, then, that there are two ruling powers, and that one of them is set over the intellectual world, the other over the visible. I do not say heaven, lest you should fancy that I am playing upon the name (οὐρανός…",
-      "description_source": "fallback",
+      "description": "Divides the ontological and cognitive hierarchy into four proportional segments, distinguishing mathematical understanding (dianoia)—reasoning from hypotheses via diagrams—from pure dialectic (noesis).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/republic_divided_line.svg",
       "image_alt": "Republic VI–VII: The Divided Line, Dianoia & the Quadrivium",
@@ -2440,8 +2446,8 @@
         ]
       },
       "labels": [
-        "republic-summary",
-        "republic-509d-511e-summary"
+        "republic-509d-511e-summary",
+        "republic-summary"
       ]
     },
     "republic/522c-534e/greek": {
@@ -2522,9 +2528,10 @@
       "title": "The Quadrivium, Stereometry & Dialectic",
       "url": "https://geometor.github.io/plato/republic/522c-534e/",
       "kicker": "GEOMETOR • plato",
-      "description": "Think a little and you will see that what has preceded will supply the answer; for if simple unity could be adequately perceived by the sight or by any other sense, then, as we were saying in the case of the finger, there would be nothing…",
-      "description_source": "fallback",
+      "description": "Establishes the fivefold mathematical curriculum—arithmetic, plane geometry, stereometry, astronomy, and harmonics—as the propaedeutic ascent preparing the soul for dialectic.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/republic_divided_line.svg",
       "image_alt": "The Quadrivium, Stereometry & Dialectic",
       "facets": {
         "languages": [
@@ -2664,9 +2671,10 @@
       "title": "The Nuptial Number (Geometrical Number)",
       "url": "https://geometor.github.io/plato/republic/546b-d/",
       "kicker": "GEOMETOR • plato",
-      "description": "After this manner:–A city which is thus constituted can hardly be shaken; but, seeing that everything which has a beginning has also an end, even a constitution such as yours will not last for ever, but will in time be dissolved. And this…",
-      "description_source": "fallback",
+      "description": "Presents the enigmatic Nuptial Number combining 3-4-5 Pythagorean right-triangle harmonics, cubic sums, and rational versus irrational diameters governing civic cycles.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/republic_divided_line.svg",
       "image_alt": "The Nuptial Number (Geometrical Number)",
       "facets": {
         "languages": [
@@ -2772,7 +2780,10 @@
           "English",
           "Greek"
         ]
-      }
+      },
+      "labels": [
+        "republic-book-summary"
+      ]
     },
     "republic/title-el": {
       "id": "republic/title-el",
@@ -3242,8 +3253,8 @@
       "title": "Theodorus’s Irrationals & Classification of Powers",
       "url": "https://geometor.github.io/plato/theaetetus/147d-148b/",
       "kicker": "GEOMETOR • plato",
-      "description": "SOCRATES: Moreover, he might answer shortly and simply, but he makes an enormous circuit. For example, when asked about the clay, he might have said simply, that clay is moistened earth–what sort of clay is not to the point.",
-      "description_source": "fallback",
+      "description": "Recounts Theodorus’s demonstrations of irrational square roots up to seventeen square feet and Theaetetus’s universal classification into rational lengths (meke) and quadratic powers (dynameis).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/theodorus_spiral.svg",
       "image_alt": "Theodorus's Right-Triangle Radical Chain (Theaetetus 147d–148b)",
@@ -3309,7 +3320,8 @@
       },
       "labels": [
         "theaetetus-147d-148b-summary",
-        "theaetetus-147c-148b-summary"
+        "theaetetus-147c-148b-summary",
+        "theaetetus-summary"
       ]
     },
     "theaetetus/index": {
@@ -3361,7 +3373,7 @@
         ]
       },
       "labels": [
-        "theaetetus-summary"
+        "theaetetus-book-summary"
       ]
     },
     "theaetetus/title-el": {
@@ -3437,8 +3449,8 @@
       "title": "Proportional Bond & Harmonic Scale of the World-Soul",
       "url": "https://geometor.github.io/plato/timaeus/31b-36d/",
       "kicker": "GEOMETOR • plato",
-      "description": "Now that which is created is of necessity corporeal, and also visible and tangible. And nothing is visible where there is no fire, or tangible which has no solidity, and nothing is solid without earth. Wherefore also God in the beginning…",
-      "description_source": "fallback",
+      "description": "Binds the four cosmic elements by two geometric mean proportionals between cubes and divides the World-Soul into the 34-pitch Pythagorean diatonic scale via arithmetic and harmonic means.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/timaeus_world_soul.svg",
       "image_alt": "The Three Platonic Means & Circles of the World-Soul (Timaeus 31c–36d)",
@@ -3567,8 +3579,8 @@
       "title": "Elementary Triangles & Cosmic Polyhedra",
       "url": "https://geometor.github.io/plato/timaeus/53c-56c/",
       "kicker": "GEOMETOR • plato",
-      "description": "In the first place, then, as is evident to all, fire and earth and water and air are bodies. And every sort of body possesses solidity, and every solid must necessarily be contained in planes; and every plane rectilinear figure is…",
-      "description_source": "fallback",
+      "description": "Reduces the four physical elements to regular polyhedra constructed from two elementary right triangles—the half-square (1:1:sqrt(2)) and half-equilateral scalene (1:sqrt(3):2).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/timaeus_triangles.svg",
       "image_alt": "Cosmic Equilateral Face Assembly (Timaeus 54d–55a)",
@@ -4128,8 +4140,8 @@
     "stephanus-republic-511e": "republic/509d-511e/index",
     "republic-509d-511e-notes": "republic/509d-511e/notes",
     "republic-notes": "republic/509d-511e/notes",
-    "republic-summary": "republic/509d-511e/summary",
     "republic-509d-511e-summary": "republic/509d-511e/summary",
+    "republic-summary": "republic/509d-511e/summary",
     "republic-525a-534e-el": "republic/522c-534e/greek",
     "stephanus-el-republic-525a": "republic/522c-534e/greek",
     "stephanus-el-republic-525b": "republic/522c-534e/greek",
@@ -4253,6 +4265,7 @@
     "republic-546b-d-summary": "republic/546b-d/summary",
     "republic": "republic/index",
     "republic-index": "republic/index",
+    "republic-book-summary": "republic/summary",
     "republic-title-el": "republic/title-el",
     "source-burnet-oct-perseus": "sources/burnet-oct-perseus",
     "cite-burnet-opera-1900": "sources/burnet-opera-1900",
@@ -4293,9 +4306,10 @@
     "theaetetus-notes": "theaetetus/147d-148b/notes",
     "theaetetus-147d-148b-summary": "theaetetus/147d-148b/summary",
     "theaetetus-147c-148b-summary": "theaetetus/147d-148b/summary",
+    "theaetetus-summary": "theaetetus/147d-148b/summary",
     "theaetetus": "theaetetus/index",
     "theaetetus-index": "theaetetus/index",
-    "theaetetus-summary": "theaetetus/summary",
+    "theaetetus-book-summary": "theaetetus/summary",
     "theaetetus-title-el": "theaetetus/title-el",
     "timaeus-31b-36d-el": "timaeus/31b-36d/greek",
     "timaeus-world-soul-el": "timaeus/31b-36d/greek",

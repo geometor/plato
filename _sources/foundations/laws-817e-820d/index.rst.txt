@@ -6,6 +6,8 @@
 :folio: Laws 817e
 :folios: Laws 817e, Laws 818b, Laws 818e, Laws 819a, Laws 819d, Laws 819e, Laws 820a, Laws 820b, Laws 820c, Laws 820d
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Prescribes arithmetic, geometry, and astronomy as civic education and exposes the philosophical scandal of confusing commensurable lengths, surfaces, and solids with incommensurable magnitudes.
+:card_image: _static/figures/foundations_peras_compass.svg
 
 .. _laws-817e-820d:
 .. _laws-817e-820d-en:

@@ -24,7 +24,7 @@ Systematic lexicon of **34 foundational Platonic concepts** governing geometric 
 - **Rendering**: Geometric figure
 - **Primary Stephanus Loci**: ``Meno 75d–76a; Parmenides 145b; Philebus 51c``
 
-Defined dialectically by Socrates at Meno 76a7 as 'the limit of solid' (στερεοῦ πέρας), anticipating Euclid Elements I, Defs. 13–14 and XI, Def. 2.
+Defined dialectically by Socrates at Meno 76a7 as 'the limit of solid' (στερεοῦ πέρας), anticipating :ref:`Euclid Elements I, Def. 13 <euclid:i.def.13>`–:ref:`14 <euclid:i.def.14>` and :ref:`XI, Def. 2 <euclid:xi.def.2>`.
 
 .. _term-stereon:
 
@@ -35,7 +35,7 @@ Defined dialectically by Socrates at Meno 76a7 as 'the limit of solid' (στερ
 - **Rendering**: Solid / Three-dimensional body
 - **Primary Stephanus Loci**: ``Meno 76a; Theaetetus 148b; Republic VII 528a–d; Timaeus 32b; Laws VII 817e``
 
-Magnitude possessing depth (βάθος) in addition to length and breadth; requires two geometric means for continuous proportion (Timaeus 32b; Elements VIII.12).
+Magnitude possessing depth (βάθος) in addition to length and breadth; requires two geometric means for continuous proportion (Timaeus 32b; :ref:`Elements VIII.12 <euclid:viii.12>`).
 
 .. _term-epipedon:
 
@@ -46,7 +46,7 @@ Magnitude possessing depth (βάθος) in addition to length and breadth; requi
 - **Rendering**: Plane surface / Plane number
 - **Primary Stephanus Loci**: ``Meno 76a; Theaetetus 148a; Republic VII 528a; Timaeus 32a, 53c``
 
-Two-dimensional surface or plane product of two factors; joined in continuous proportion by a single mean proportional (Timaeus 32a; Elements VIII.11).
+Two-dimensional surface or plane product of two factors; joined in continuous proportion by a single mean proportional (Timaeus 32a; :ref:`Elements VIII.11 <euclid:viii.11>`).
 
 .. _term-peras:
 
@@ -112,7 +112,7 @@ Both the geometer's analytic reduction of a problem to an auxiliary condition (M
 - **Rendering**: Elliptic application of area
 - **Primary Stephanus Loci**: ``Meno 87a``
 
-To apply (παρατείνειν) a given area along the diameter of a circle so as to fall short (ἐλλείπειν) by a figure similar to the applied area—equivalent to inscribing a triangle of given area in a circle and to Euclid Elements VI.28.
+To apply (παρατείνειν) a given area along the diameter of a circle so as to fall short (ἐλλείπειν) by a figure similar to the applied area—equivalent to inscribing a triangle of given area in a circle and to :ref:`Euclid Elements VI.28 <euclid:vi.28>`.
 
 .. _term-mekos:
 
@@ -134,7 +134,7 @@ In Theaetetus's classification (148a–b), any line segment commensurable in lin
 - **Rendering**: Quadratic power / Incommensurable square-root line
 - **Primary Stephanus Loci**: ``Theaetetus 147d–148b; Republic VIII 546b; Timaeus 31c``
 
-A line segment incommensurable in length (μήκει οὐ σύμμετρος) with the unit, yet commensurable by the plane square area it has the 'power' (δύναται) to generate (√2, √3, √5, ..., √17; cf. Euclid Elements X, Defs. 1–4 & X.9).
+A line segment incommensurable in length (μήκει οὐ σύμμετρος) with the unit, yet commensurable by the plane square area it has the 'power' (δύναται) to generate (√2, √3, √5, ..., √17; cf. :ref:`Euclid Elements X, Def. 1 <euclid:x.def.1>`–:ref:`4 <euclid:x.def.4>` & :ref:`X.9 <euclid:x.9>`).
 
 .. _term-isos-isakis:
 
@@ -145,7 +145,7 @@ A line segment incommensurable in length (μήκει οὐ σύμμετρος) w
 - **Rendering**: Equilateral square number
 - **Primary Stephanus Loci**: ``Theaetetus 147e``
 
-An integer factorable as equal times equal (n = k · k), likened to a square geometric figure; its side is commensurable in length (mēkos) with the unit (Euclid VII, Def. 18).
+An integer factorable as equal times equal (n = k · k), likened to a square geometric figure; its side is commensurable in length (mēkos) with the unit (:ref:`Euclid VII, Def. 18 <euclid:vii.def.18>`).
 
 .. _term-promekes:
 
@@ -222,7 +222,7 @@ The self-grounding first principle of the whole (ἡ τοῦ παντὸς ἀρ
 - **Rendering**: Pure number theory
 - **Primary Stephanus Loci**: ``Republic VII 525a–526c; Philebus 56d–e``
 
-First science of the Platonic Quadrivium, contemplating abstract equal units completely indivisible and free of sensible inequality (cf. Euclid Books VII–IX).
+First science of the Platonic Quadrivium, contemplating abstract equal units completely indivisible and free of sensible inequality (cf. Euclid Books :ref:`VII <euclid:book-vii>`–:ref:`IX <euclid:book-ix>`).
 
 .. _term-logistike:
 
@@ -244,7 +244,7 @@ Paired with arithmetic as the study of the mutual quantitative relations of numb
 - **Rendering**: Solid geometry (three-dimensional increase)
 - **Primary Stephanus Loci**: ``Republic VII 528a–d``
 
-Third science of the Quadrivium—inserted by Socrates between plane geometry and astronomy—investigating cubes and figures sharing depth; historically realized in Theaetetus's and Eudoxus's work culminating in Euclid Elements Books XI–XIII.
+Third science of the Quadrivium—inserted by Socrates between plane geometry and astronomy—investigating cubes and figures sharing depth; historically realized in Theaetetus's and Eudoxus's work culminating in Euclid *Elements* Books :ref:`XI <euclid:book-xi>`–:ref:`XIII <euclid:book-xiii>`.
 
 .. _term-dialektike:
 

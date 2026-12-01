@@ -6,6 +6,8 @@
 :folio: Phil. 51b
 :folios: Phil. 51b, Phil. 51d, Phil. 51e, Phil. 52a, Phil. 52b, Phil. 52c
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Defines pure, non-relative geometric beauty in planes and solids constructed with compass, lathe, and straightedge, whose measure is intrinsic rather than comparative.
+:card_image: _static/figures/foundations_peras_compass.svg
 
 .. _philebus-51b-52c:
 .. _philebus-51b-52c-en:
