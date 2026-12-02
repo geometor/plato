@@ -3053,6 +3053,29 @@
         "cite-euclid-xiii-13"
       ]
     },
+    "sources/foundations/index": {
+      "id": "sources/foundations/index",
+      "docname": "sources/foundations/index",
+      "type": "source_record",
+      "title": "Dialogues on Measure & Proportion — Sources & Build",
+      "url": "https://geometor.github.io/plato/sources/foundations/",
+      "kicker": "GEOMETOR • plato",
+      "description": "Late dialogues probing the optical definition of straightness and roundness in Parmenides (137d–138a), Limit in Philebus, and incommensurability in Laws VII.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/foundations_peras_compass.svg",
+      "image_alt": "Dialogues on Measure & Proportion — Sources & Build",
+      "facets": {
+        "author": "Plato of Athens",
+        "year": "-360",
+        "year_sort": -360,
+        "year_label": "ca. 360 BCE",
+        "year_display": "ca. 360 BCE"
+      },
+      "labels": [
+        "sources-foundations"
+      ]
+    },
     "sources/heath-greek-math-1921": {
       "id": "sources/heath-greek-math-1921",
       "docname": "sources/heath-greek-math-1921",
@@ -3085,7 +3108,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/plato/sources/",
       "kicker": "GEOMETOR • plato",
-      "description_source": "empty",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
@@ -3119,6 +3143,29 @@
       },
       "labels": [
         "source-jowett-1892-gutenberg"
+      ]
+    },
+    "sources/meno/index": {
+      "id": "sources/meno/index",
+      "docname": "sources/meno/index",
+      "type": "source_record",
+      "title": "Meno — Sources & Build",
+      "url": "https://geometor.github.io/plato/sources/meno/",
+      "kicker": "GEOMETOR • plato",
+      "description": "Socrates defines figure as the limit of solid (75d–76a), guides the slave boy to double a square by constructing a new square upon its diagonal (82b–85b), and introduces the geometer’s hypothesis (86e–87b).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/meno_diagonal_doubling.svg",
+      "image_alt": "Meno — Sources & Build",
+      "facets": {
+        "author": "Plato of Athens",
+        "year": "-385",
+        "year_sort": -385,
+        "year_label": "ca. 385 BCE",
+        "year_display": "ca. 385 BCE"
+      },
+      "labels": [
+        "sources-meno"
       ]
     },
     "sources/pacioli-divina-1509": {
@@ -3169,29 +3216,27 @@
         "cite-proclus-in-euclidem"
       ]
     },
-    "sources/proclus-in-timaeum": {
-      "id": "sources/proclus-in-timaeum",
-      "docname": "sources/proclus-in-timaeum",
+    "sources/republic/index": {
+      "id": "sources/republic/index",
+      "docname": "sources/republic/index",
       "type": "source_record",
-      "title": "Proclus Diadochus — In Platonis Timaeum Commentaria, ed. Ernst Diehl, 3 vols. (Leipzig: Teubner, 1903–1906)",
-      "url": "https://geometor.github.io/plato/sources/proclus-in-timaeum.html",
+      "title": "Republic — Sources & Build",
+      "url": "https://geometor.github.io/plato/sources/republic/",
       "kicker": "GEOMETOR • plato",
-      "description": "Proclus Diadochus — In Platonis Timaeum Commentaria, ed. Ernst Diehl, 3 vols. (Leipzig: Teubner, 1903–1906) - Citation Key: proclus:in-timaeum | Locus: Vol. II, pp. 167–236 (on Tim. 35a–36d) - Significance…",
+      "description": "The proportional Divided Line bridges visible image and intelligible form (509d–511e), the Quadrivium.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
-      "image_alt": "Proclus Diadochus — In Platonis Timaeum Commentaria, ed. Ernst Diehl, 3 vols. (Leipzig: Teubner, 1903–1906)",
+      "image": "https://geometor.github.io/plato/_static/figures/republic_divided_line.svg",
+      "image_alt": "Republic — Sources & Build",
       "facets": {
-        "year": "450",
-        "year_sort": 450,
-        "year_label": "ca. 450 CE",
-        "year_display": "ca. 450 CE",
-        "edition_year": "1906"
-      },
-      "bib": {
-        "citation_key": "proclus_in_timaeum"
+        "author": "Plato of Athens",
+        "year": "-375",
+        "year_sort": -375,
+        "year_label": "ca. 375 BCE",
+        "year_display": "ca. 375 BCE"
       },
       "labels": [
-        "cite-proclus-in-timaeum"
+        "sources-republic"
       ]
     },
     "sources/stephanus-1578": {
@@ -3215,6 +3260,77 @@
       },
       "labels": [
         "cite-stephanus-1578"
+      ]
+    },
+    "sources/theaetetus/index": {
+      "id": "sources/theaetetus/index",
+      "docname": "sources/theaetetus/index",
+      "type": "source_record",
+      "title": "Theaetetus — Sources & Build",
+      "url": "https://geometor.github.io/plato/sources/theaetetus/",
+      "kicker": "GEOMETOR • plato",
+      "description": "Theodorus of Cyrene constructs geometric lines whose squares span from 3 to 17 square feet, prompting young Theaetetus to classify rational lengths (mēkē) and incommensurable powers (dynameis).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/theodorus_spiral.svg",
+      "image_alt": "Theaetetus — Sources & Build",
+      "facets": {
+        "author": "Plato of Athens",
+        "year": "-369",
+        "year_sort": -369,
+        "year_label": "ca. 369 BCE",
+        "year_display": "ca. 369 BCE"
+      },
+      "labels": [
+        "sources-theaetetus"
+      ]
+    },
+    "sources/timaeus/index": {
+      "id": "sources/timaeus/index",
+      "docname": "sources/timaeus/index",
+      "type": "source_record",
+      "title": "Timaeus — Sources & Build",
+      "url": "https://geometor.github.io/plato/sources/timaeus/",
+      "kicker": "GEOMETOR • plato",
+      "description": "Timaeus of Locri weaves the World-Soul from geometric, harmonic, and arithmetic means into a 34-pitch diatonic scale (31b–36d) and constructs the five regular solids (53c–56c).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image": "https://geometor.github.io/plato/_static/figures/timaeus_world_soul.svg",
+      "image_alt": "Timaeus — Sources & Build",
+      "facets": {
+        "author": "Plato of Athens",
+        "year": "-360",
+        "year_sort": -360,
+        "year_label": "ca. 360 BCE",
+        "year_display": "ca. 360 BCE"
+      },
+      "labels": [
+        "sources-timaeus"
+      ]
+    },
+    "sources/timaeus/proclus-in-timaeum": {
+      "id": "sources/timaeus/proclus-in-timaeum",
+      "docname": "sources/timaeus/proclus-in-timaeum",
+      "type": "source_record",
+      "title": "Proclus Diadochus — In Platonis Timaeum Commentaria, ed. Ernst Diehl, 3 vols. (Leipzig: Teubner, 1903–1906)",
+      "url": "https://geometor.github.io/plato/sources/timaeus/proclus-in-timaeum.html",
+      "kicker": "GEOMETOR • plato",
+      "description": "Proclus Diadochus — In Platonis Timaeum Commentaria, ed. Ernst Diehl, 3 vols. (Leipzig: Teubner, 1903–1906) - Citation Key: proclus:in-timaeum | Locus: Vol. II, pp. 167–236 (on Tim. 35a–36d) - Significance…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
+      "image_alt": "Proclus Diadochus — In Platonis Timaeum Commentaria, ed. Ernst Diehl, 3 vols. (Leipzig: Teubner, 1903–1906)",
+      "facets": {
+        "year": "450",
+        "year_sort": 450,
+        "year_label": "ca. 450 CE",
+        "year_display": "ca. 450 CE",
+        "edition_year": "1906"
+      },
+      "bib": {
+        "citation_key": "proclus_in_timaeum"
+      },
+      "labels": [
+        "cite-proclus-in-timaeum"
       ]
     },
     "theaetetus/147d-148b/greek": {
@@ -4277,13 +4393,18 @@
     "cite-euclid-viii-11": "sources/euclid-viii-11",
     "cite-euclid-x-def-1": "sources/euclid-x-def-1",
     "cite-euclid-xiii-13": "sources/euclid-xiii-13",
+    "sources-foundations": "sources/foundations/index",
     "cite-heath-greek-math-1921": "sources/heath-greek-math-1921",
     "sources": "sources/index",
     "source-jowett-1892-gutenberg": "sources/jowett-1892-gutenberg",
+    "sources-meno": "sources/meno/index",
     "cite-pacioli-divina-1509": "sources/pacioli-divina-1509",
     "cite-proclus-in-euclidem": "sources/proclus-in-euclidem",
-    "cite-proclus-in-timaeum": "sources/proclus-in-timaeum",
+    "sources-republic": "sources/republic/index",
     "cite-stephanus-1578": "sources/stephanus-1578",
+    "sources-theaetetus": "sources/theaetetus/index",
+    "sources-timaeus": "sources/timaeus/index",
+    "cite-proclus-in-timaeum": "sources/timaeus/proclus-in-timaeum",
     "theaetetus-147d-148b-el": "theaetetus/147d-148b/greek",
     "theaetetus-147c-148b-el": "theaetetus/147d-148b/greek",
     "theaetetus-el": "theaetetus/147d-148b/greek",
