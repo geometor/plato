@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Round Equidistance & Optical Straightness
 :canonical_id: Parmenides 137d–138a
 :folio: Parm. 138a

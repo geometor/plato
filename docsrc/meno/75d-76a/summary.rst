@@ -19,19 +19,3 @@ Architectural Thesis
 Unit I gathers the three foundational mathematical episodes of :person:`Plato's <plato>` *Meno*—the earliest surviving Greek text to stage an explicit geometric diagram step by step:
 
 1. **Dialectical Definition of Figure (75d–76a)**: Before defining virtue, :person:`Socrates <socrates>` offers :person:`Meno <meno>` a model geometric definition: roundness (*strongylotēs*) is merely *a* figure, whereas universal :term:`figure <schema>` (*schēma*) is **the limit of solid** (*στερεοῦ πέρας*, :ref:`76a <stephanus-meno-76a>`).
-
-Stephanus Overview
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 22 18 42 18
-
-   * - Section
-     - Stephanus Span
-     - Mathematical & Philosophical Argument
-     - Tracks
-   * - **I.1 Definition of Figure**
-     - ``75d–76a``
-     - Genus vs. species; surface, solid (*stereon*), and :term:`limit <peras>` (*peras*).
-     - :ref:`English <stephanus-meno-75d>` · :ref:`Greek <stephanus-el-meno-75d>`

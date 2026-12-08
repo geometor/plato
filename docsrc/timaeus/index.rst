@@ -16,6 +16,7 @@
 :kicker: Dialogue · Stephanus 31b–56c · 2 Passages · 4 Tracks
 :description: Timaeus of Locri weaves the World-Soul from geometric, harmonic, and arithmetic means into a 34-pitch diatonic scale (31b–36d) and constructs the five regular solids (53c–56c).
 :card_image: _static/figures/timaeus_world_soul.svg
+:media_style: vector
 
 .. _timaeus:
 .. _timaeus-index:

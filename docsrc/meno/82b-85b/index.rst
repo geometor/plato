@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Slave-Boy Square Doubling & Anamnesis
 :canonical_id: Meno 82b–85b
 :folio: Meno 81e

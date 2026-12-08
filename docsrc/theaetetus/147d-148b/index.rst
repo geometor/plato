@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Theodorus's Irrationals & Classification of Powers
 :canonical_id: Theaetetus 147d–148b
 :folio: Theaet. 147c

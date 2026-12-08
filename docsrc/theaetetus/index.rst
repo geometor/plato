@@ -16,6 +16,7 @@
 :kicker: Dialogue · Stephanus 147d–148b · 1 Passage · 4 Tracks
 :description: Theodorus of Cyrene constructs geometric lines whose squares span from 3 to 17 square feet, prompting young Theaetetus to classify rational lengths (mēkē) and incommensurable powers (dynameis).
 :card_image: _static/figures/theodorus_spiral.svg
+:media_style: vector
 
 .. _theaetetus:
 .. _theaetetus-index:

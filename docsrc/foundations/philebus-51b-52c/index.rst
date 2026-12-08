@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Pure Geometric Beauty by Compass & Rule
 :canonical_id: Philebus 51b–52c
 :folio: Phil. 51b

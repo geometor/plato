@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: The Divided Line & Proportional Ascent
 :canonical_id: Republic VI, 509d–511e
 :folio: Rep. 509d

@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Definition of Figure as the Limit of Solid
 :canonical_id: Meno 75d–76a
 :folio: Meno 75e
