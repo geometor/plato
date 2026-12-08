@@ -16,6 +16,7 @@
 :kicker: Thematic Anthology · 5 Passages · 4 Tracks
 :description: Late dialogues probing the optical definition of straightness and roundness in Parmenides (137d–138a), Limit in Philebus, and incommensurability in Laws VII.
 :card_image: _static/figures/foundations_peras_compass.svg
+:media_style: vector
 
 .. _foundations:
 .. _foundations-index:

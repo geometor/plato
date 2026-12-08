@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: The Method of Hypothesis & Application of Area
 :canonical_id: Meno 86e–87b
 :folio: Meno 87b

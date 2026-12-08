@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: The Quadrivium, Stereometry & Dialectic
 :canonical_id: Republic VII, 522c–534e
 :folio: Rep. 525a

@@ -24,19 +24,3 @@ Architectural Thesis
 Unit VI gathers the late-Platonic axiomatic, ontological, aesthetic, and pedagogical foundations of geometry across *Parmenides*, *Philebus*, and *Laws* Book VII:
 
 3. **Dimensional Incommensurability (*Laws* VII 817e–820d)**: In his final work, the :person:`Athenian Stranger <athenian-stranger>` mandates three liberal mathematical disciplines (arithmetic, metrics of line/surface/solid, and celestial kinematics) and castigates Greek education for assuming that length (:g:`O C <foundations-peras:/ O C />`, :math:`Q=1`), plane surface (:g:`O D <foundations-peras:/ O D />`, :math:`Q=2`), and solid depth (:g:`O E <foundations-peras:/ O E />`, :math:`Q=3`) are universally :term:`commensurable <symmetros-asymmetros>`.
-
-Stephanus Overview
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 26 18 38 18
-
-   * - Section
-     - Stephanus Span
-     - Mathematical & Philosophical Argument
-     - Tracks
-   * - **VI.5 Laws VII Incommensurability**
-     - ``VII, 817e–820d``
-     - Commensurable vs. incommensurable lengths, planes, and solids (:math:`1, \sqrt{2}, \sqrt{3}`).
-     - :ref:`English <stephanus-laws-817e>` · :ref:`Greek <stephanus-el-laws-817e>`

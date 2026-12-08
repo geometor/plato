@@ -16,6 +16,7 @@
 :kicker: Dialogue · Stephanus 75d–87b · 3 Passages · 4 Tracks
 :description: Socrates defines figure as the limit of solid (75d–76a), guides the slave boy to double a square by constructing a new square upon its diagonal (82b–85b), and introduces the geometer's hypothesis (86e–87b).
 :card_image: _static/figures/meno_diagonal_doubling.svg
+:media_style: vector
 
 .. _meno:
 .. _meno-index:

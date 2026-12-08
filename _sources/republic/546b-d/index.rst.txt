@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: The Nuptial Number (Geometrical Number)
 :canonical_id: Republic VIII, 546b–d
 :folio: Rep. 546d

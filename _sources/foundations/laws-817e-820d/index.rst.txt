@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Dimensional Incommensurability (Lines, Planes & Solids)
 :canonical_id: Laws VII, 817e–820d
 :folio: Laws 817e

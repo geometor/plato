@@ -16,6 +16,7 @@
 :kicker: Dialogue · Books VI–VIII · 3 Passages · 4 Tracks
 :description: The proportional Divided Line bridges visible image and intelligible form (`509d–511e`), the Quadrivium.
 :card_image: _static/figures/republic_divided_line.svg
+:media_style: vector
 
 .. _republic:
 .. _republic-index:

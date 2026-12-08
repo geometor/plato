@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Beginning, Middle, Extremes & Figure
 :canonical_id: Parmenides 145a–b
 :folio: Parm. 145b

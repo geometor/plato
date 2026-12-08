@@ -530,6 +530,7 @@
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/foundations_peras_compass.svg",
       "image_alt": "Dialogues on Measure & Proportion",
+      "media_style": "vector",
       "facets": {
         "author": "Plato of Athens",
         "year": "-360",
@@ -1634,6 +1635,7 @@
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/meno_diagonal_doubling.svg",
       "image_alt": "Meno",
+      "media_style": "vector",
       "facets": {
         "author": "Plato of Athens",
         "year": "-385",
@@ -2747,6 +2749,7 @@
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/republic_divided_line.svg",
       "image_alt": "Republic",
+      "media_style": "vector",
       "facets": {
         "author": "Plato of Athens",
         "year": "-375",
@@ -3108,7 +3111,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/plato/sources/",
       "kicker": "GEOMETOR • plato",
-      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description": "Primary archival witnesses and critical editions underlying the works in this archive.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image_alt": "Sources",
@@ -3454,6 +3457,7 @@
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/theodorus_spiral.svg",
       "image_alt": "Theaetetus",
+      "media_style": "vector",
       "facets": {
         "author": "Plato of Athens",
         "year": "-369",
@@ -3789,6 +3793,7 @@
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
       "image": "https://geometor.github.io/plato/_static/figures/timaeus_world_soul.svg",
       "image_alt": "Timaeus",
+      "media_style": "vector",
       "facets": {
         "author": "Plato of Athens",
         "year": "-360",

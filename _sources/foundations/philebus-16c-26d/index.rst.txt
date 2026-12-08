@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Limit (Peras), Unlimited (Apeiron) & Measure
 :canonical_id: Philebus 16c–26d
 :folio: Phil. 16c

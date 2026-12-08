@@ -11,7 +11,7 @@
 Timaeus — Sources & Build
 =========================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read Timaeus </timaeus/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read Timaeus </timaeus/index>`
 
 The Journey
 -----------
@@ -23,8 +23,6 @@ Semantic Assembly & Graphics
 
 * **Parallel Track Assembly** — Primary witness texts and English translations are organized into folder-per-unit codex nodes (EN · Summary · Notes) via ``photon-platform/publish``, keeping primary translations separate from summaries and notes.
 * **Structured Semantic Apparatus** — Prose tracks carry cross-corpus links to definitions, people, primary-source citations, and symbolic modeling studies.
-
-.. include:: _stats.rst.inc
 
 Specimen Pages
 --------------

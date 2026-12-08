@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Proportional Bond & Harmonic Scale of the World-Soul
 :canonical_id: Timaeus 31b–36d
 :folio: Tim. 31c

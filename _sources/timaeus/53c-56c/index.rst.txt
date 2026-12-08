@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Elementary Triangles & Cosmic Polyhedra
 :canonical_id: Timaeus 53c–56c
 :folio: Tim. 53e
