@@ -669,7 +669,6 @@
         ]
       },
       "labels": [
-        "foundations-summary",
         "laws-817e-820d-summary"
       ]
     },
@@ -1161,7 +1160,10 @@
           "English",
           "Greek"
         ]
-      }
+      },
+      "labels": [
+        "foundations-summary"
+      ]
     },
     "foundations/title-el": {
       "id": "foundations/title-el",
@@ -3321,7 +3323,8 @@
       "description": "Proclus Diadochus — In Platonis Timaeum Commentaria, ed. Ernst Diehl, 3 vols. (Leipzig: Teubner, 1903–1906) - Citation Key: proclus:in-timaeum | Locus: Vol. II, pp. 167–236 (on Tim. 35a–36d) - Significance…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/plato/_static/medallion.svg",
-      "image_alt": "Proclus Diadochus — In Platonis Timaeum Commentaria, ed. Ernst Diehl, 3 vols. (Leipzig: Teubner, 1903–1906)",
+      "image": "https://geometor.github.io/plato/_static/figures/timaeus_world_soul.svg",
+      "image_alt": "Timaeus — Sources & Build",
       "facets": {
         "year": "450",
         "year_sort": 450,
@@ -3935,7 +3938,6 @@
     "stephanus-laws-820d": "foundations/laws-817e-820d/index",
     "laws-817e-820d-notes": "foundations/laws-817e-820d/notes",
     "foundations-notes": "foundations/laws-817e-820d/notes",
-    "foundations-summary": "foundations/laws-817e-820d/summary",
     "laws-817e-820d-summary": "foundations/laws-817e-820d/summary",
     "parmenides-137d-138a-el": "foundations/parmenides-137d-138a/greek",
     "stephanus-el-parmenides-137d": "foundations/parmenides-137d-138a/greek",
@@ -4085,6 +4087,7 @@
     "stephanus-philebus-52c": "foundations/philebus-51b-52c/index",
     "philebus-51b-52c-notes": "foundations/philebus-51b-52c/notes",
     "philebus-51b-52c-summary": "foundations/philebus-51b-52c/summary",
+    "foundations-summary": "foundations/summary",
     "foundations-title-el": "foundations/title-el",
     "glossary": "glossary",
     "term-schema": "glossary",
